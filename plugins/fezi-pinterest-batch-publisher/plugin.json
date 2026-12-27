@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Pinterest Batch Publisher",
+  "slug": "fezi-pinterest-batch-publisher",
+  "catalogNumber": 15,
+  "category": "Creator tools",
+  "description": "Prepare authorized image collections and descriptive metadata for scheduled or batch Pinterest publication.",
+  "workflows": [
+    "Inventory licensed images",
+    "Draft titles and descriptions",
+    "Review target boards and schedule",
+    "Check publication results after approval"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

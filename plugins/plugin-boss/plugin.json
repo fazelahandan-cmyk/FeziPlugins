@@ -1,0 +1,15 @@
+{
+  "name": "Plugin Boss",
+  "slug": "plugin-boss",
+  "catalogNumber": 23,
+  "category": "Developer tools",
+  "description": "Design specialized agent responsibilities and coordinate tools with explicit boundaries, quality checks and handoffs.",
+  "workflows": [
+    "Break the goal into tasks",
+    "Assign compatible agents and permissions",
+    "Set evidence and quality gates",
+    "Review completed outputs"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

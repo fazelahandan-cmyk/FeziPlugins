@@ -1,58 +1,39 @@
-<div align="center">
-
-<img src="logo.png" alt="FEZI Telegram Bot Maker" width="192">
-
 # FEZI Telegram Bot Maker
 
-[FEZI Studio](https://fzi.app) · [Persian Dark Horse](https://persianDarkhorse.com) · [Download logo](logo.png)
+<img src="../../docs/logos/fezi-telegram-bot-maker.png" width="160" alt="FEZI Telegram Bot Maker logo">
 
-</div>
+**Catalog #31 · AI & automation · Documentation-only profile**
 
-## Overview
+Design Telegram bots and Mini Apps with documented message flows, authorization and safe credential handling.
 
-FEZI Telegram Bot Maker is represented in the FEZI Studio visual collection by the artwork shown above. Named FEZI Studio project; implementation details and source files are pending. This page gives the project a permanent, easy-to-share entry in the catalog and provides a downloadable copy of its icon. The artwork can be used in a listing, announcement, or project documentation with the correct project name.
+## Intended workflows
 
-## Project files
+1. Define supported commands.
 
-The source code, installation steps, supported platforms, release history, and license have not been supplied for this item. Those sections will be added from its actual project files. Until then, this page serves as a visual identity and catalog entry.
+2. Check Bot API permissions.
 
-## Assets
+3. Implement and test flows.
 
-- [Download the logo as PNG](logo.png)
-- [Browse all FEZI projects](../../README.md)
+4. Deploy with protected secrets.
 
-## Links
+## What the public materials contain
 
-- [FEZI Studio](https://fzi.app)
-- [Persian Dark Horse](https://persianDarkhorse.com)
+This page documents the intended product scope. The shared skill collection provides reusable instructions; it does not establish a deployed service, a standalone executable, or a tested connector for this profile.
 
-## About FEZI Telegram Bot Maker
+- [Download logo](../../docs/logos/fezi-telegram-bot-maker.png)
 
-**FEZI Telegram Bot Maker** focuses on planning and building Telegram bots. This page collects its visual identity, official links, and downloadable logo. Feature details will be updated when the project source and documentation are available.
+- [Download the shared 3,675-skill archive](../../docs/downloads/fezi-skills-3675.zip)
 
-## How to use
+## Setup and verification
 
-Define bot commands and prepare a BotFather token in a secure environment. For current announcements and guidance, check [FEZI Studio](https://fzi.app) and the [Telegram channel](https://t.me/FeziStudio).
+Before trying an integration, check the actual source package, runtime requirements, license, permitted provider access, and documented installation instructions. Use an isolated test project, keep credentials outside source control, and review external changes before publishing. No independent live runtime is claimed.
 
-## Get the catalog files
+## Maintainer
 
-The commands below download this page and its logo:
+Created by FEZI Studio · [fzi.app](https://fzi.app) · [Persian Dark Horse](https://persianDarkhorse.com)
 
-```bash
-git clone https://github.com/fazelahandan-cmyk/FeziPlugins.git
-cd FeziPlugins/plugins/fezi-telegram-bot-maker
-```
+## Reviewed download
 
-These commands download catalog assets. Installation instructions for executable plugin code will be added when the source files and official setup steps are available.
+[Reviewed starter template v1.0](../../docs/downloads/plugins/fezi-telegram-bot-maker.zip) — MIT. Telegram information bot starter template only; not full Bot Maker or live relay. No real token included. 7 Python unit tests passed.
 
-## Stay connected
-
-[![Telegram](https://img.shields.io/badge/Telegram-Join%20FeziStudio-26A5E4?logo=telegram&logoColor=white)](https://t.me/FeziStudio)
-
-[Join the FEZI Studio Telegram channel](https://t.me/FeziStudio) for release news and usage guides.
-
-## Download FEZI skills
-
-[⬇ Download the FEZI Studio skill pack (3,675 skills)](../../docs/downloads/fezi-skills-3675.zip)
-
-The skill pack contains instruction files. Executable plugin setup depends on each plugin's published connection and source code.
+SHA-256: `1ff8e927ac45c858f33a9537c78a6eb059f31a98343d9ca2b732d5a1f0de75b1`

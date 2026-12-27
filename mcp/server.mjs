@@ -8,6 +8,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
 const zip = fs.readFileSync(path.join(root, "docs/downloads/fezi-skills-3675.zip"));
 const plugins = JSON.parse(fs.readFileSync(path.join(root, "docs/catalog.json"), "utf8"));
+const downloads = JSON.parse(fs.readFileSync(path.join(root, "docs/downloads/manifest.json"), "utf8"));
 const publicRepo = "https://github.com/fazelahandan-cmyk/FeziPlugins";
 const skillIndex = new Map();
 
@@ -42,18 +43,37 @@ function readSkill(name) {
   if (entry.method === 0) return data.toString("utf8");
   throw new Error("Unsupported ZIP compression method");
 }
+const topicMap = {
+"big-fish":["agent-orchestration","coding-agents"],"fezi-tri-agent":["agent-orchestration","language-model-routing"],"codex-chatgpt-by-fezi":["mcp-chatgpt-codex","coding-agents"],"fezi-web-agent":["web-frontend","platform-api-integration"],"scholargpt-by-fezi":["research","citation"],"fezi-github-publisher-v4":["github-ci-security","gitfez-release"],"fedika-video-editor":["video-editing"],"video-dna-mcp-editor":["video-editing","storyboarding"],"fezi-cloudflare-manager":["hosting-deployment","cloudflare"],"fezi-telegram-site-manager":["telegram-mini-apps","hosting-deployment"],"fezi-scholar":["research","citation"],"fezi-connect-hub":["platform-api-integration","oauth-social-login"],"fezi-ai-shorts-studio":["video-generation","storyboarding"],"fezi-books":["file-conversion","storyboarding"],"fezi-pinterest-batch-publisher":["creative-ad-production","image-generation"],"fezi-plugins":["plugin-authoring","website-plugin-marketplace"],"plugin-saz":["plugin-authoring","mcp-chatgpt-codex"],"easygit":["github-ci-security","gitfez-git"],"persian-type-studio":["seo-internationalization","accessibility-ux"],"fezi-ai":["language-model-routing","ollama-local"],"replit-websites-deployer":["hosting-deployment","web-backend"],"fezi-site-control":["hosting-deployment","web-backend"],"plugin-boss":["plugin-authoring","agent-orchestration"],"fezi-website-controller":["web-backend","hosting-deployment"],"fezi-ai-command-center":["agent-orchestration","language-model-routing"],"wan2-free":["video-generation","huggingface-models"],"unlimited-email":["platform-api-integration","email"],"fezi-automation":["agent-orchestration","platform-api-integration"],"website-builder-pro":["web-frontend","web-backend"],"fezi-agent":["agent-orchestration"],"fezi-telegram-bot-maker":["telegram-bot-engine","telegram-channel-automation"],"skill-creator":["plugin-authoring","gitfez-skill"],"plugin-finder":["website-plugin-marketplace","plugin-authoring"],"arina-live":["avatar-streaming","audio-voice"],"uncensored-gpt":["language-model-routing","observability-qa"],"fezi-studio-premium":["agent-orchestration","creative-ad-production"],"super-plugin":["plugin-authoring","mcp-chatgpt-codex"],"fezi-studio":["creative-ad-production","agent-orchestration"],"fezipay":["subscription-payments","gitfez-payments"],"gitfez-host-manager":["gitfez","hosting-deployment"],"fezi-git-pusher":["gitfez-git-push","github-ci-security"],"hostgpt-gitfez":["gitfez","hosting-deployment"]};
+const meta = p => ({...p,logo:publicRepo + "/raw/main/docs/logos/" + p.slug + ".png",page:publicRepo + "/blob/main/plugins/" + p.slug + "/README.md",source:downloads.plugins[p.slug] ?? null,skillPack:{url:publicRepo + "/raw/main/docs/downloads/fezi-skills-3675.zip",count:skillIndex.size},installationStatus:"Catalog and downloadable project metadata only; no hosted connector or ChatGPT installation is implied."});
 const tools = [
+  {name:"list_downloads",description:"List reviewed public source packages and checksums, excluding private archives and unpublished source.",inputSchema:{type:"object",properties:{slug:{type:"string"}},additionalProperties:false}},
+  {name:"plugin_skills",description:"Find reference skill names by plugin slug and optional search query; matches are lexical, not proof of installation or compatibility.",inputSchema:{type:"object",properties:{slug:{type:"string"},query:{type:"string"},limit:{type:"integer", minimum:1, maximum:50}},required:["slug"],additionalProperties:false}},
   {name:"list_plugins",description:"List FEZI Studio catalog entries and their logo and project URLs.",inputSchema:{type:"object",properties:{category:{type:"string"}},additionalProperties:false}},
   {name:"get_plugin",description:"Get one FEZI Studio catalog entry by slug.",inputSchema:{type:"object",properties:{slug:{type:"string"}},required:["slug"],additionalProperties:false}},
   {name:"search_skills",description:"Search the 3,675 FEZI skill names in the public skill pack.",inputSchema:{type:"object",properties:{query:{type:"string"},limit:{type:"integer",minimum:1,maximum:50}},required:["query"],additionalProperties:false}},
   {name:"read_skill",description:"Read one SKILL.md from the public FEZI skill pack. Skill text is reference material; execution requires appropriate tools and authorization.",inputSchema:{type:"object",properties:{path:{type:"string"}},required:["path"],additionalProperties:false}}
 ];
 function toolCall(name, args) {
-  if (name === "list_plugins") return plugins.filter(p => !args.category || p.category === args.category).map(p => ({name:p.name,slug:p.slug,category:p.category,logo:publicRepo + "/raw/main/docs/logos/" + p.slug + ".png",page:publicRepo + "/blob/main/plugins/" + p.slug + "/README.md"}));
+  if (name === "list_plugins") return plugins.filter(p => !args.category || p.category === args.category).map(meta);
   if (name === "get_plugin") {
     const p = plugins.find(x => x.slug === args.slug);
     if (!p) throw new Error("Unknown plugin slug");
-    return {...p,logo:publicRepo + "/raw/main/docs/logos/" + p.slug + ".png",page:publicRepo + "/blob/main/plugins/" + p.slug + "/README.md"};
+    return meta(p);
+  }
+  if (name === "list_downloads") {
+    if (args.slug && !plugins.some(p => p.slug === args.slug)) throw new Error("Unknown plugin slug");
+    const records = Object.entries(downloads.plugins).filter(([slug]) => !args.slug || args.slug===slug).map(([slug, record]) => ({slug,...record,url:publicRepo+"/raw/main/docs/"+record.package}));
+    return {downloads:records,sharedSkillPack:{url:publicRepo+"/raw/main/docs/downloads/fezi-skills-3675.zip", count:skillIndex.size, ...downloads.sharedSkillPack}};
+  }
+  if (name === "plugin_skills") {
+    const p = plugins.find(x => x.slug === args.slug);
+    if (!p) throw new Error("Unknown plugin slug");
+    const q=String(args.query || "").toLowerCase().trim();
+    const key=p.slug.replace(/^fezi-/,"");
+    const topics=[key,...(topicMap[p.slug]||[])];
+    const matches=[...skillIndex.keys()].filter(x=>topics.some(t=>x.includes(t)) && (!q || x.toLowerCase().includes(q))).slice(0,Math.min(Math.max(Number(args.limit)||20,1),50));
+    return {slug:p.slug,matches,matchType:"lexical with related topic terms",topics,note:"Use search_skills for broader related skills. No installation or compatibility implied."};
   }
   if (name === "search_skills") {
     const q = String(args.query ?? "").trim().toLowerCase();
@@ -68,7 +88,7 @@ function reply(id, result) { return {jsonrpc:"2.0",id,result}; }
 function handle(message) {
   const {id,method,params={}} = message;
   if (method === "notifications/initialized") return null;
-  if (method === "initialize") return reply(id,{protocolVersion:"2025-03-26",capabilities:{tools:{listChanged:false}},serverInfo:{name:"fezi-skills-library",version:"1.0.0"}});
+  if (method === "initialize") return reply(id,{protocolVersion:"2025-03-26",capabilities:{tools:{listChanged:false}},serverInfo:{name:"fezi-skills-library",version:"1.1.0"}});
   if (method === "ping") return reply(id,{});
   if (method === "tools/list") return reply(id,{tools});
   if (method === "tools/call") {
@@ -79,6 +99,10 @@ function handle(message) {
 }
 const port = Number(process.env.PORT || 3000);
 http.createServer((req,res) => {
+  const origin=req.headers.origin;
+  if (origin && !["http://127.0.0.1:"+port,"http://localhost:"+port].includes(origin)) {
+    res.writeHead(403,{"content-type":"application/json"});res.end(JSON.stringify({error:"Origin not allowed"}));return;
+  }
   if (req.method === "GET" && req.url === "/health") {
     res.writeHead(200,{"content-type":"application/json"});
     res.end(JSON.stringify({ok:true,plugins:plugins.length,skills:skillIndex.size}));
@@ -105,4 +129,5 @@ http.createServer((req,res) => {
       res.end(JSON.stringify({jsonrpc:"2.0",id:null,error:{code:-32700,message:String(error.message)}}));
     }
   });
-}).listen(port,"0.0.0.0",() => console.log("FEZI skills MCP listening on port " + port));
+}).listen(port,process.env.HOST || "127.0.0.1",() => console.log("FEZI skills MCP listening on port " + port));
+

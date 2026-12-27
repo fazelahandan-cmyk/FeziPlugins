@@ -1,0 +1,15 @@
+{
+  "name": "Skill Creator",
+  "slug": "skill-creator",
+  "catalogNumber": 32,
+  "category": "Developer tools",
+  "description": "Develop reusable agent skills with focused instructions, clear input and output contracts, and validation examples.",
+  "workflows": [
+    "Define skill scope",
+    "Draft reusable instructions",
+    "Construct representative tests",
+    "Refine documentation and limitations"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

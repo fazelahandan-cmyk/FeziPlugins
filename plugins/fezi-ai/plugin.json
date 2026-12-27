@@ -1,0 +1,15 @@
+{
+  "name": "FEZI AI",
+  "slug": "fezi-ai",
+  "catalogNumber": 20,
+  "category": "AI & automation",
+  "description": "Organize AI tool choices and workflows based on task, provider availability, cost and required permissions.",
+  "workflows": [
+    "Describe the task",
+    "Compare available models and tools",
+    "Select a bounded workflow",
+    "Review output quality and cost"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

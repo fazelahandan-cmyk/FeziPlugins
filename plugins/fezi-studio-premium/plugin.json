@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Studio Premium",
+  "slug": "fezi-studio-premium",
+  "catalogNumber": 36,
+  "category": "Studio & services",
+  "description": "Coordinate advanced development and deployment workflows with clear component availability, testing and cost checks.",
+  "workflows": [
+    "Define project requirements",
+    "Compare available services and cost",
+    "Plan development and deployment",
+    "Verify each integration"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

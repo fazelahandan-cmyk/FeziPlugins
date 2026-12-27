@@ -1,380 +1,857 @@
 [
   {
-    "name": "Arina Live",
-    "slug": "arina-live",
-    "category": "AI & automation",
-    "description": "live conversational interaction.",
-    "logo": "logos/arina-live.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/arina-live/README.md",
-    "download": "logos/arina-live.png"
-  },
-  {
-    "name": "EasyGit",
-    "slug": "easygit",
+    "name": "Big Fish",
+    "slug": "big-fish",
+    "catalogNumber": 1,
     "category": "Developer tools",
-    "description": "simpler Git workflows.",
-    "logo": "logos/easygit.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/easygit/README.md",
-    "download": "logos/easygit.png"
+    "description": "Present authorized GitHub projects as browsable tool pages with clear dependencies, artifact links and setup guidance.",
+    "workflows": [
+      "Inspect the repository and license",
+      "Inventory public files and dependencies",
+      "Draft overview and download instructions",
+      "Verify each link against the actual artifact"
+    ],
+    "logo": "logos/big-fish.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/big-fish/README.md",
+    "download": "logos/big-fish.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "FEZI Agent",
-    "slug": "fezi-agent",
+    "name": "FEZI Tri-Agent",
+    "slug": "fezi-tri-agent",
+    "catalogNumber": 2,
     "category": "AI & automation",
-    "description": "an agent-focused assistant for multi-step tasks.",
-    "logo": "logos/fezi-agent.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-agent/README.md",
-    "download": "logos/fezi-agent.png"
+    "description": "Coordinate Codex, Claude Code and Hermes Agent as distinct planning, implementation and review roles for an authorized development task.",
+    "workflows": [
+      "Define the task and scope",
+      "Assign separate agent roles",
+      "Compare code reviews and test results",
+      "Merge only reviewed changes"
+    ],
+    "logo": "logos/fezi-tri-agent.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-tri-agent/README.md",
+    "download": "logos/fezi-tri-agent.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "FEZI AI",
-    "slug": "fezi-ai",
+    "name": "Codex ChatGPT by FEZI",
+    "slug": "codex-chatgpt-by-fezi",
+    "catalogNumber": 3,
+    "category": "Developer tools",
+    "description": "Guide repository development from architecture inspection through small code changes, testing and release notes.",
+    "workflows": [
+      "Inspect project structure",
+      "Propose a focused implementation",
+      "Run available checks",
+      "Prepare a reviewed commit or pull request"
+    ],
+    "logo": "logos/codex-chatgpt-by-fezi.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/codex-chatgpt-by-fezi/README.md",
+    "download": "logos/codex-chatgpt-by-fezi.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI Web Agent",
+    "slug": "fezi-web-agent",
+    "catalogNumber": 4,
     "category": "AI & automation",
-    "description": "a gateway to FEZI Studio AI tools.",
-    "logo": "logos/fezi-ai.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-ai/README.md",
-    "download": "logos/fezi-ai.png"
+    "description": "Research public web sources and organize authorized browser workflows with source citations and explicit action boundaries.",
+    "workflows": [
+      "Identify reliable sources",
+      "Gather relevant evidence",
+      "Summarize findings with references",
+      "Request approval for external actions"
+    ],
+    "logo": "logos/fezi-web-agent.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-web-agent/README.md",
+    "download": "logos/fezi-web-agent.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "FEZI AI Command Center",
-    "slug": "fezi-ai-command-center",
-    "category": "AI & automation",
-    "description": "a workspace for organizing AI tasks.",
-    "logo": "logos/fezi-ai-command-center.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-ai-command-center/README.md",
-    "download": "logos/fezi-ai-command-center.png"
-  },
-  {
-    "name": "FEZI AI Shorts Studio",
-    "slug": "fezi-ai-shorts-studio",
-    "category": "AI & automation",
-    "description": "aI-assisted short-video creation.",
-    "logo": "logos/fezi-ai-shorts-studio.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-ai-shorts-studio/README.md",
-    "download": "logos/fezi-ai-shorts-studio.png"
-  },
-  {
-    "name": "FEZI Automation",
-    "slug": "fezi-automation",
-    "category": "AI & automation",
-    "description": "tools for repetitive workflows.",
-    "logo": "logos/fezi-automation.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-automation/README.md",
-    "download": "logos/fezi-automation.png"
-  },
-  {
-    "name": "FEZI Books",
-    "slug": "fezi-books",
+    "name": "ScholarGPT by FEZI",
+    "slug": "scholargpt-by-fezi",
+    "catalogNumber": 5,
     "category": "Creator tools",
-    "description": "book and reading-content tools.",
-    "logo": "logos/fezi-books.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-books/README.md",
-    "download": "logos/fezi-books.png"
+    "description": "Structure scholarly research around evidence, reproducible search strategies, source assessment and documented writing.",
+    "workflows": [
+      "Define a research question",
+      "Search relevant scholarly databases",
+      "Compare study methodologies",
+      "Draft a cited literature review"
+    ],
+    "logo": "logos/scholargpt-by-fezi.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/scholargpt-by-fezi/README.md",
+    "download": "logos/scholargpt-by-fezi.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "FEZI Concept 01",
-    "slug": "fezi-concept-01",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-01.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-01/README.md",
-    "download": "logos/fezi-concept-01.png"
-  },
-  {
-    "name": "FEZI Concept 02",
-    "slug": "fezi-concept-02",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-02.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-02/README.md",
-    "download": "logos/fezi-concept-02.png"
-  },
-  {
-    "name": "FEZI Concept 03",
-    "slug": "fezi-concept-03",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-03.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-03/README.md",
-    "download": "logos/fezi-concept-03.png"
-  },
-  {
-    "name": "FEZI Concept 04",
-    "slug": "fezi-concept-04",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-04.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-04/README.md",
-    "download": "logos/fezi-concept-04.png"
-  },
-  {
-    "name": "FEZI Concept 05",
-    "slug": "fezi-concept-05",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-05.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-05/README.md",
-    "download": "logos/fezi-concept-05.png"
-  },
-  {
-    "name": "FEZI Concept 06",
-    "slug": "fezi-concept-06",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-06.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-06/README.md",
-    "download": "logos/fezi-concept-06.png"
-  },
-  {
-    "name": "FEZI Concept 07",
-    "slug": "fezi-concept-07",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-07.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-07/README.md",
-    "download": "logos/fezi-concept-07.png"
-  },
-  {
-    "name": "FEZI Concept 08",
-    "slug": "fezi-concept-08",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-08.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-08/README.md",
-    "download": "logos/fezi-concept-08.png"
-  },
-  {
-    "name": "FEZI Concept 09",
-    "slug": "fezi-concept-09",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-09.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-09/README.md",
-    "download": "logos/fezi-concept-09.png"
-  },
-  {
-    "name": "FEZI Concept 10",
-    "slug": "fezi-concept-10",
-    "category": "Visual concepts",
-    "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "logos/fezi-concept-10.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-10/README.md",
-    "download": "logos/fezi-concept-10.png"
-  },
-  {
-    "name": "FEZI Connect Hub",
-    "slug": "fezi-connect-hub",
+    "name": "FEZI GitHub Publisher v4",
+    "slug": "fezi-github-publisher-v4",
+    "catalogNumber": 6,
     "category": "Developer tools",
-    "description": "connections between tools and services.",
-    "logo": "logos/fezi-connect-hub.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-connect-hub/README.md",
-    "download": "logos/fezi-connect-hub.png"
+    "description": "Prepare repository documentation, source artifacts, metadata and checks before publishing to an authorized GitHub repository.",
+    "workflows": [
+      "Audit files for secrets",
+      "Prepare release notes and asset manifest",
+      "Confirm the target repository and branch",
+      "Validate published artifacts"
+    ],
+    "logo": "logos/fezi-github-publisher-v4.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-github-publisher-v4/README.md",
+    "download": "logos/fezi-github-publisher-v4.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "FEZI Git Pusher",
-    "slug": "fezi-git-pusher",
-    "category": "Developer tools",
-    "description": "publishing Git changes.",
-    "logo": "logos/fezi-git-pusher.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-git-pusher/README.md",
-    "download": "logos/fezi-git-pusher.png"
-  },
-  {
-    "name": "FEZI Pinterest Batch Publisher",
-    "slug": "fezi-pinterest-batch-publisher",
+    "name": "FEDIKA Video Editor",
+    "slug": "fedika-video-editor",
+    "catalogNumber": 7,
     "category": "Creator tools",
-    "description": "preparing batches of Pinterest posts.",
-    "logo": "logos/fezi-pinterest-batch-publisher.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-pinterest-batch-publisher/README.md",
-    "download": "logos/fezi-pinterest-batch-publisher.png"
+    "description": "Plan FFmpeg-based editing from supplied video files, with timeline, audio, captions and export settings.",
+    "workflows": [
+      "Inspect media properties",
+      "Map edits to timeline and filters",
+      "Render a test segment",
+      "Export and inspect the resulting video"
+    ],
+    "logo": "logos/fedika-video-editor.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fedika-video-editor/README.md",
+    "download": "logos/fedika-video-editor.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "FEZI Plugins",
-    "slug": "fezi-plugins",
+    "name": "Video DNA MCP Editor",
+    "slug": "video-dna-mcp-editor",
+    "catalogNumber": 8,
+    "category": "Creator tools",
+    "description": "Design repeatable editing recipes for short-form clips, batch processing and media metadata.",
+    "workflows": [
+      "Inventory source clips",
+      "Choose a reusable clip recipe",
+      "Plan captions, framing and audio",
+      "Validate outputs before batch export"
+    ],
+    "logo": "logos/video-dna-mcp-editor.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/video-dna-mcp-editor/README.md",
+    "download": "logos/video-dna-mcp-editor.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": "downloads/plugins/video-dna-mcp-editor.zip",
+    "packageStatus": "Reviewed related source add-on",
+    "version": "0.7.0",
+    "license": "MIT",
+    "packageNote": "VIDEO DNA SuperCore related source add-on, not the full VIDEO DNA editor runtime. Optional authorized YouTube import, local processing. Original images, nested downloads, publish workflows omitted."
+  },
+  {
+    "name": "FEZI Cloudflare Manager",
+    "slug": "fezi-cloudflare-manager",
+    "catalogNumber": 9,
     "category": "Developer tools",
-    "description": "the FEZI Studio plugin collection.",
-    "logo": "logos/fezi-plugins.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-plugins/README.md",
-    "download": "logos/fezi-plugins.png"
+    "description": "Document Cloudflare DNS, Workers, domains and deployment workflows with least-privilege configuration and rollback.",
+    "workflows": [
+      "Inventory authorized zones and projects",
+      "Inspect DNS records and worker configuration",
+      "Prepare reviewed changes",
+      "Verify deployment and rollback readiness"
+    ],
+    "logo": "logos/fezi-cloudflare-manager.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-cloudflare-manager/README.md",
+    "download": "logos/fezi-cloudflare-manager.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": "downloads/plugins/fezi-cloudflare-manager.zip",
+    "packageStatus": "Reviewed source package",
+    "version": "1.0.1",
+    "license": "MIT",
+    "packageNote": "Local MCP bridge. Real Cloudflare actions require user-supplied credentials and permission; no external calls tested."
+  },
+  {
+    "name": "FEZI Telegram Site Manager",
+    "slug": "fezi-telegram-site-manager",
+    "catalogNumber": 10,
+    "category": "Developer tools",
+    "description": "Organize authorized website and Telegram bot management with explicit permission and connection checks.",
+    "workflows": [
+      "Identify owned bot and site",
+      "Map required credentials and permissions",
+      "Prepare a scoped workflow",
+      "Test on a private destination"
+    ],
+    "logo": "logos/fezi-telegram-site-manager.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-telegram-site-manager/README.md",
+    "download": "logos/fezi-telegram-site-manager.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
     "name": "FEZI Scholar",
     "slug": "fezi-scholar",
+    "catalogNumber": 11,
     "category": "Creator tools",
-    "description": "research and study assistance.",
+    "description": "Support multilingual scientific research with reference screening, claims verification and transparent bibliographies.",
+    "workflows": [
+      "Define inclusion criteria",
+      "Gather relevant sources",
+      "Evaluate conflicting evidence",
+      "Produce a cited synthesis"
+    ],
     "logo": "logos/fezi-scholar.png",
     "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-scholar/README.md",
-    "download": "logos/fezi-scholar.png"
+    "download": "logos/fezi-scholar.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "FEZI Site Control",
-    "slug": "fezi-site-control",
+    "name": "FEZI Connect Hub",
+    "slug": "fezi-connect-hub",
+    "catalogNumber": 12,
     "category": "Developer tools",
-    "description": "website management tasks.",
-    "logo": "logos/fezi-site-control.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-site-control/README.md",
-    "download": "logos/fezi-site-control.png"
+    "description": "Map connections between services and social accounts while identifying authentication scopes, data flow and missing access.",
+    "workflows": [
+      "Inventory required services",
+      "Map permission scopes",
+      "Create an integration plan",
+      "Verify connections without storing plaintext secrets"
+    ],
+    "logo": "logos/fezi-connect-hub.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-connect-hub/README.md",
+    "download": "logos/fezi-connect-hub.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "FEZI Studio",
-    "slug": "fezi-studio",
-    "category": "Studio & services",
-    "description": "the central FEZI Studio identity.",
-    "logo": "logos/fezi-studio.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-studio/README.md",
-    "download": "logos/fezi-studio.png"
-  },
-  {
-    "name": "FEZI Studio Premium",
-    "slug": "fezi-studio-premium",
-    "category": "Studio & services",
-    "description": "premium FEZI Studio options.",
-    "logo": "logos/fezi-studio-premium.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-studio-premium/README.md",
-    "download": "logos/fezi-studio-premium.png"
-  },
-  {
-    "name": "FEZI Telegram Bot Maker",
-    "slug": "fezi-telegram-bot-maker",
-    "category": "AI & automation",
-    "description": "planning and building Telegram bots.",
-    "logo": "logos/fezi-telegram-bot-maker.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-telegram-bot-maker/README.md",
-    "download": "logos/fezi-telegram-bot-maker.png"
-  },
-  {
-    "name": "FEZI Website Controller",
-    "slug": "fezi-website-controller",
-    "category": "Developer tools",
-    "description": "website operations and review.",
-    "logo": "logos/fezi-website-controller.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-website-controller/README.md",
-    "download": "logos/fezi-website-controller.png"
-  },
-  {
-    "name": "FeziPay",
-    "slug": "fezipay",
-    "category": "Studio & services",
-    "description": "payment-related workflows.",
-    "logo": "logos/fezipay.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezipay/README.md",
-    "download": "logos/fezipay.png"
-  },
-  {
-    "name": "GitFez Host Manager",
-    "slug": "gitfez-host-manager",
-    "category": "Developer tools",
-    "description": "git-related hosting management.",
-    "logo": "logos/gitfez-host-manager.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/gitfez-host-manager/README.md",
-    "download": "logos/gitfez-host-manager.png"
-  },
-  {
-    "name": "HostGPT GitFez",
-    "slug": "hostgpt-gitfez",
-    "category": "Developer tools",
-    "description": "hosting and GitFez workflows.",
-    "logo": "logos/hostgpt-gitfez.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/hostgpt-gitfez/README.md",
-    "download": "logos/hostgpt-gitfez.png"
-  },
-  {
-    "name": "Persian Type Studio",
-    "slug": "persian-type-studio",
+    "name": "FEZI AI Shorts Studio",
+    "slug": "fezi-ai-shorts-studio",
+    "catalogNumber": 13,
     "category": "Creator tools",
-    "description": "persian typography creation.",
-    "logo": "logos/persian-type-studio.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/persian-type-studio/README.md",
-    "download": "logos/persian-type-studio.png"
+    "description": "Plan short-form social video production with narrative beats, clip selection, captions and platform-specific export requirements.",
+    "workflows": [
+      "Develop a short storyboard",
+      "Choose licensed source media",
+      "Prepare captions and cuts",
+      "Review vertical exports"
+    ],
+    "logo": "logos/fezi-ai-shorts-studio.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-ai-shorts-studio/README.md",
+    "download": "logos/fezi-ai-shorts-studio.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "Plugin Boss",
-    "slug": "plugin-boss",
-    "category": "Developer tools",
-    "description": "organizing plugins.",
-    "logo": "logos/plugin-boss.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/plugin-boss/README.md",
-    "download": "logos/plugin-boss.png"
+    "name": "FEZI Books",
+    "slug": "fezi-books",
+    "catalogNumber": 14,
+    "category": "Creator tools",
+    "description": "Organize Persian OCR, manuscript editing and book workflows with text validation and readable layouts.",
+    "workflows": [
+      "Inspect supplied document pages",
+      "Extract and proofread text",
+      "Structure chapters and typography",
+      "Package the edited manuscript"
+    ],
+    "logo": "logos/fezi-books.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-books/README.md",
+    "download": "logos/fezi-books.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "Plugin Finder",
-    "slug": "plugin-finder",
+    "name": "FEZI Pinterest Batch Publisher",
+    "slug": "fezi-pinterest-batch-publisher",
+    "catalogNumber": 15,
+    "category": "Creator tools",
+    "description": "Prepare authorized image collections and descriptive metadata for scheduled or batch Pinterest publication.",
+    "workflows": [
+      "Inventory licensed images",
+      "Draft titles and descriptions",
+      "Review target boards and schedule",
+      "Check publication results after approval"
+    ],
+    "logo": "logos/fezi-pinterest-batch-publisher.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-pinterest-batch-publisher/README.md",
+    "download": "logos/fezi-pinterest-batch-publisher.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI Plugins",
+    "slug": "fezi-plugins",
+    "catalogNumber": 16,
     "category": "Developer tools",
-    "description": "finding a plugin for a specific need.",
-    "logo": "logos/plugin-finder.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/plugin-finder/README.md",
-    "download": "logos/plugin-finder.png"
+    "description": "Provide a browsable, accurate index of FEZI plugin documentation, assets and reusable skills.",
+    "workflows": [
+      "Find a matching tool",
+      "Review scope and prerequisites",
+      "Download available documentation or assets",
+      "Verify runtime status before connection"
+    ],
+    "logo": "logos/fezi-plugins.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-plugins/README.md",
+    "download": "logos/fezi-plugins.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": "downloads/plugins/fezi-plugins.zip",
+    "packageStatus": "Reviewed related catalog source",
+    "version": "1.0",
+    "license": "MIT",
+    "packageNote": "Legacy FEZI AI public catalog static source; only one documented add-on and one bot template, not the current 42 plugin catalog. Images omitted/replaced with original diagram, nested zip replaced with reviewed source add-on."
   },
   {
     "name": "Plugin Saz",
     "slug": "plugin-saz",
+    "catalogNumber": 17,
     "category": "Developer tools",
-    "description": "designing and creating plugins.",
+    "description": "Specify reusable plugin, GPT and skill packages with bounded workflows and permission requirements.",
+    "workflows": [
+      "Define intended capabilities",
+      "Draft tool and skill descriptions",
+      "Design minimal scopes and test cases",
+      "Package configuration for review"
+    ],
     "logo": "logos/plugin-saz.png",
     "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/plugin-saz/README.md",
-    "download": "logos/plugin-saz.png"
+    "download": "logos/plugin-saz.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": "downloads/plugins/plugin-saz.zip",
+    "packageStatus": "Reviewed source package",
+    "version": "1.0.1",
+    "license": "MIT",
+    "packageNote": "Local offline package generator. Historical metadata index reduced to bundled skills; third-party redistribution rights not assumed. No deployment or platform installation."
+  },
+  {
+    "name": "EasyGit",
+    "slug": "easygit",
+    "catalogNumber": 18,
+    "category": "Developer tools",
+    "description": "Simplify daily Git repository operations through understandable branch, commit and review workflows.",
+    "workflows": [
+      "Check repository and branch",
+      "Inspect the diff",
+      "Prepare a meaningful commit",
+      "Review push or pull request before executing"
+    ],
+    "logo": "logos/easygit.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/easygit/README.md",
+    "download": "logos/easygit.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "Persian Type Studio",
+    "slug": "persian-type-studio",
+    "catalogNumber": 19,
+    "category": "Creator tools",
+    "description": "Plan Persian typography, RTL text layouts and font choices for publication and digital design.",
+    "workflows": [
+      "Inspect language and font needs",
+      "Choose licensed fonts",
+      "Check shaping and line breaks",
+      "Export reviewed typography assets"
+    ],
+    "logo": "logos/persian-type-studio.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/persian-type-studio/README.md",
+    "download": "logos/persian-type-studio.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI AI",
+    "slug": "fezi-ai",
+    "catalogNumber": 20,
+    "category": "AI & automation",
+    "description": "Organize AI tool choices and workflows based on task, provider availability, cost and required permissions.",
+    "workflows": [
+      "Describe the task",
+      "Compare available models and tools",
+      "Select a bounded workflow",
+      "Review output quality and cost"
+    ],
+    "logo": "logos/fezi-ai.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-ai/README.md",
+    "download": "logos/fezi-ai.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
     "name": "Replit Websites Deployer",
     "slug": "replit-websites-deployer",
+    "catalogNumber": 21,
     "category": "Developer tools",
-    "description": "publishing websites from Replit.",
+    "description": "Plan migration of an authorized Replit website to suitable hosting while preserving dependencies and environment configuration.",
+    "workflows": [
+      "Audit runtime and build instructions",
+      "Check environment variable requirements",
+      "Prepare target host configuration",
+      "Test deployment and rollback"
+    ],
     "logo": "logos/replit-websites-deployer.png",
     "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/replit-websites-deployer/README.md",
-    "download": "logos/replit-websites-deployer.png"
+    "download": "logos/replit-websites-deployer.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "Skill Creator",
-    "slug": "skill-creator",
-    "category": "Creator tools",
-    "description": "creating reusable AI skills.",
-    "logo": "logos/skill-creator.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/skill-creator/README.md",
-    "download": "logos/skill-creator.png"
-  },
-  {
-    "name": "Super Plugin",
-    "slug": "super-plugin",
+    "name": "FEZI Site Control",
+    "slug": "fezi-site-control",
+    "catalogNumber": 22,
     "category": "Developer tools",
-    "description": "combining several tasks in one workflow.",
-    "logo": "logos/super-plugin.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/super-plugin/README.md",
-    "download": "logos/super-plugin.png"
+    "description": "Review authorized website content, structure and deployment operations directly from a documented workflow.",
+    "workflows": [
+      "Confirm site ownership and access",
+      "Inspect requested change",
+      "Prepare a reversible patch",
+      "Verify the result on the site"
+    ],
+    "logo": "logos/fezi-site-control.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-site-control/README.md",
+    "download": "logos/fezi-site-control.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
-    "name": "Uncensored GPT",
-    "slug": "uncensored-gpt",
+    "name": "Plugin Boss",
+    "slug": "plugin-boss",
+    "catalogNumber": 23,
+    "category": "Developer tools",
+    "description": "Design specialized agent responsibilities and coordinate tools with explicit boundaries, quality checks and handoffs.",
+    "workflows": [
+      "Break the goal into tasks",
+      "Assign compatible agents and permissions",
+      "Set evidence and quality gates",
+      "Review completed outputs"
+    ],
+    "logo": "logos/plugin-boss.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/plugin-boss/README.md",
+    "download": "logos/plugin-boss.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI Website Controller",
+    "slug": "fezi-website-controller",
+    "catalogNumber": 24,
+    "category": "Developer tools",
+    "description": "Maintain an authorized FEZI Studio website through scoped content updates, quality checks and reversible publishing plans.",
+    "workflows": [
+      "Inspect current site version",
+      "Identify intended edits",
+      "Preview and review changes",
+      "Publish only approved changes and verify"
+    ],
+    "logo": "logos/fezi-website-controller.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-website-controller/README.md",
+    "download": "logos/fezi-website-controller.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI AI Command Center",
+    "slug": "fezi-ai-command-center",
+    "catalogNumber": 25,
     "category": "AI & automation",
-    "description": "conversational AI.",
-    "logo": "logos/uncensored-gpt.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/uncensored-gpt/README.md",
-    "download": "logos/uncensored-gpt.png"
-  },
-  {
-    "name": "Unlimited Email",
-    "slug": "unlimited-email",
-    "category": "Studio & services",
-    "description": "email-related workflows.",
-    "logo": "logos/unlimited-email.png",
-    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/unlimited-email/README.md",
-    "download": "logos/unlimited-email.png"
+    "description": "Organize AI projects, assigned agents, task state and review evidence in a coherent development workflow.",
+    "workflows": [
+      "Inventory tasks and dependencies",
+      "Define agent roles",
+      "Track milestones and blockers",
+      "Verify completed work against acceptance criteria"
+    ],
+    "logo": "logos/fezi-ai-command-center.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-ai-command-center/README.md",
+    "download": "logos/fezi-ai-command-center.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
     "name": "Wan2 Free",
     "slug": "wan2-free",
+    "catalogNumber": 26,
     "category": "Creator tools",
-    "description": "aI video workflows.",
+    "description": "Plan video generation using compatible Wan models and available compute while checking costs and model requirements.",
+    "workflows": [
+      "Select a compatible model",
+      "Confirm hardware or provider limits",
+      "Prepare a shot prompt",
+      "Inspect generated clips and rights"
+    ],
     "logo": "logos/wan2-free.png",
     "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/wan2-free/README.md",
-    "download": "logos/wan2-free.png"
+    "download": "logos/wan2-free.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "Unlimited Email",
+    "slug": "unlimited-email",
+    "catalogNumber": 27,
+    "category": "Studio & services",
+    "description": "Design approved email and alias workflows with clear provider limits, consent, authentication and abuse safeguards.",
+    "workflows": [
+      "Inventory authorized addresses",
+      "Check provider rules",
+      "Configure legitimate aliases or templates",
+      "Review recipients and deliverability"
+    ],
+    "logo": "logos/unlimited-email.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/unlimited-email/README.md",
+    "download": "logos/unlimited-email.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI Automation",
+    "slug": "fezi-automation",
+    "catalogNumber": 28,
+    "category": "AI & automation",
+    "description": "Create auditable workflow designs using n8n and reusable skills, with error handling and explicitly scoped service access.",
+    "workflows": [
+      "Map triggers and actions",
+      "Configure least-privilege credentials",
+      "Add retries and validation",
+      "Test before scheduling"
+    ],
+    "logo": "logos/fezi-automation.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-automation/README.md",
+    "download": "logos/fezi-automation.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   },
   {
     "name": "Website Builder Pro",
     "slug": "website-builder-pro",
+    "catalogNumber": 29,
     "category": "Developer tools",
-    "description": "building website pages.",
+    "description": "Plan and build responsive sites and apps from a brief, with accessible layouts, deployment documentation and tests.",
+    "workflows": [
+      "Define pages and user flows",
+      "Create accessible interface",
+      "Implement and test features",
+      "Prepare deployment instructions"
+    ],
     "logo": "logos/website-builder-pro.png",
     "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/website-builder-pro/README.md",
-    "download": "logos/website-builder-pro.png"
+    "download": "logos/website-builder-pro.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI Agent",
+    "slug": "fezi-agent",
+    "catalogNumber": 30,
+    "category": "AI & automation",
+    "description": "Coordinate bounded project-building tasks with transparent status, evidence and checkpoints for review.",
+    "workflows": [
+      "Clarify goal and constraints",
+      "Break work into steps",
+      "Execute authorized operations",
+      "Verify outputs and hand off remaining work"
+    ],
+    "logo": "logos/fezi-agent.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-agent/README.md",
+    "download": "logos/fezi-agent.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI Telegram Bot Maker",
+    "slug": "fezi-telegram-bot-maker",
+    "catalogNumber": 31,
+    "category": "AI & automation",
+    "description": "Design Telegram bots and Mini Apps with documented message flows, authorization and safe credential handling.",
+    "workflows": [
+      "Define supported commands",
+      "Check Bot API permissions",
+      "Implement and test flows",
+      "Deploy with protected secrets"
+    ],
+    "logo": "logos/fezi-telegram-bot-maker.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-telegram-bot-maker/README.md",
+    "download": "logos/fezi-telegram-bot-maker.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": "downloads/plugins/fezi-telegram-bot-maker.zip",
+    "packageStatus": "Reviewed starter template",
+    "version": "1.0",
+    "license": "MIT",
+    "packageNote": "Telegram information bot starter template only; not full Bot Maker or live relay. No real token included."
+  },
+  {
+    "name": "Skill Creator",
+    "slug": "skill-creator",
+    "catalogNumber": 32,
+    "category": "Developer tools",
+    "description": "Develop reusable agent skills with focused instructions, clear input and output contracts, and validation examples.",
+    "workflows": [
+      "Define skill scope",
+      "Draft reusable instructions",
+      "Construct representative tests",
+      "Refine documentation and limitations"
+    ],
+    "logo": "logos/skill-creator.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/skill-creator/README.md",
+    "download": "logos/skill-creator.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "Plugin Finder",
+    "slug": "plugin-finder",
+    "catalogNumber": 33,
+    "category": "Developer tools",
+    "description": "Find appropriate plugin or tool candidates using public documentation and check integration prerequisites.",
+    "workflows": [
+      "Describe required capability",
+      "Compare documented tools",
+      "Verify install and permission requirements",
+      "Recommend a tested or clearly unverified option"
+    ],
+    "logo": "logos/plugin-finder.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/plugin-finder/README.md",
+    "download": "logos/plugin-finder.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "Arina Live",
+    "slug": "arina-live",
+    "catalogNumber": 34,
+    "category": "Creator tools",
+    "description": "Plan live avatar presentations and interactive broadcast workflows, including script, audio, moderation and consent.",
+    "workflows": [
+      "Define character and presentation",
+      "Prepare script and licensed assets",
+      "Configure approved live tools",
+      "Review latency and output quality"
+    ],
+    "logo": "logos/arina-live.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/arina-live/README.md",
+    "download": "logos/arina-live.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "Uncensored GPT",
+    "slug": "uncensored-gpt",
+    "catalogNumber": 35,
+    "category": "AI & automation",
+    "description": "Organize creative dialogue and model selection with transparent capabilities, provider rules and user safety boundaries.",
+    "workflows": [
+      "Choose a suitable model",
+      "Define creative brief",
+      "Review conversational output",
+      "Apply provider and content requirements"
+    ],
+    "logo": "logos/uncensored-gpt.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/uncensored-gpt/README.md",
+    "download": "logos/uncensored-gpt.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI Studio Premium",
+    "slug": "fezi-studio-premium",
+    "catalogNumber": 36,
+    "category": "Studio & services",
+    "description": "Coordinate advanced development and deployment workflows with clear component availability, testing and cost checks.",
+    "workflows": [
+      "Define project requirements",
+      "Compare available services and cost",
+      "Plan development and deployment",
+      "Verify each integration"
+    ],
+    "logo": "logos/fezi-studio-premium.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-studio-premium/README.md",
+    "download": "logos/fezi-studio-premium.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "Super Plugin",
+    "slug": "super-plugin",
+    "catalogNumber": 37,
+    "category": "Developer tools",
+    "description": "Organize multiple plugins and reusable skills into a documented workflow, checking permissions and compatibility.",
+    "workflows": [
+      "Identify needed capabilities",
+      "Select compatible tools",
+      "Map handoffs and access",
+      "Test the combined workflow"
+    ],
+    "logo": "logos/super-plugin.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/super-plugin/README.md",
+    "download": "logos/super-plugin.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI Studio",
+    "slug": "fezi-studio",
+    "catalogNumber": 38,
+    "category": "Studio & services",
+    "description": "Present the central FEZI Studio collection and connect users to its documented projects, services and release information.",
+    "workflows": [
+      "Browse service categories",
+      "Review individual project pages",
+      "Locate approved resources",
+      "Confirm availability and support details"
+    ],
+    "logo": "logos/fezi-studio.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-studio/README.md",
+    "download": "logos/fezi-studio.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FeziPay",
+    "slug": "fezipay",
+    "catalogNumber": 39,
+    "category": "Studio & services",
+    "description": "Design legitimate payment and invoicing workflows with provider requirements, reconciliation and privacy safeguards.",
+    "workflows": [
+      "Define payment use case",
+      "Review authorized provider capabilities",
+      "Document records and reconciliation",
+      "Test using sandbox transactions"
+    ],
+    "logo": "logos/fezipay.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezipay/README.md",
+    "download": "logos/fezipay.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "GitFez Host Manager",
+    "slug": "gitfez-host-manager",
+    "catalogNumber": 40,
+    "category": "Developer tools",
+    "description": "Coordinate repository, hosting and deployment planning with clear service boundaries and safe operational checks.",
+    "workflows": [
+      "Inspect repository and host settings",
+      "Plan build and secrets configuration",
+      "Validate staging deployment",
+      "Prepare rollback and release notes"
+    ],
+    "logo": "logos/gitfez-host-manager.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/gitfez-host-manager/README.md",
+    "download": "logos/gitfez-host-manager.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "FEZI Git Pusher",
+    "slug": "fezi-git-pusher",
+    "catalogNumber": 41,
+    "category": "Developer tools",
+    "description": "Prepare reviewed Git pushes and publication to authorized GitHub repositories with checks for secrets and unintended changes.",
+    "workflows": [
+      "Inspect working tree",
+      "Review files and commit contents",
+      "Confirm remote and branch",
+      "Push only when authorized and verify"
+    ],
+    "logo": "logos/fezi-git-pusher.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-git-pusher/README.md",
+    "download": "logos/fezi-git-pusher.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
+  },
+  {
+    "name": "HostGPT / GitFez",
+    "slug": "hostgpt-gitfez",
+    "catalogNumber": 42,
+    "category": "Developer tools",
+    "description": "Plan project hosting and deployment through documented build, service configuration and operational checks.",
+    "workflows": [
+      "Inventory application requirements",
+      "Compare hosting capabilities",
+      "Configure a scoped deployment plan",
+      "Validate runtime and domain status"
+    ],
+    "logo": "logos/hostgpt-gitfez.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/hostgpt-gitfez/README.md",
+    "download": "logos/hostgpt-gitfez.png",
+    "skills": "downloads/fezi-skills-3675.zip",
+    "status": "documentation-only",
+    "package": null,
+    "packageStatus": "Not supplied"
   }
 ]

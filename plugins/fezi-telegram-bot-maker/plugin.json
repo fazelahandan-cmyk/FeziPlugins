@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Telegram Bot Maker",
+  "slug": "fezi-telegram-bot-maker",
+  "catalogNumber": 31,
+  "category": "AI & automation",
+  "description": "Design Telegram bots and Mini Apps with documented message flows, authorization and safe credential handling.",
+  "workflows": [
+    "Define supported commands",
+    "Check Bot API permissions",
+    "Implement and test flows",
+    "Deploy with protected secrets"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

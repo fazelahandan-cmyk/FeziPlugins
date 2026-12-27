@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Plugins",
+  "slug": "fezi-plugins",
+  "catalogNumber": 16,
+  "category": "Developer tools",
+  "description": "Provide a browsable, accurate index of FEZI plugin documentation, assets and reusable skills.",
+  "workflows": [
+    "Find a matching tool",
+    "Review scope and prerequisites",
+    "Download available documentation or assets",
+    "Verify runtime status before connection"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

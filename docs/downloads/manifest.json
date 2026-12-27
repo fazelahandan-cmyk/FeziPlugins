@@ -1,0 +1,59 @@
+{
+  "plugins": {
+    "video-dna-mcp-editor": {
+      "package": "downloads/plugins/video-dna-mcp-editor.zip",
+      "packageStatus": "Reviewed related source add-on",
+      "version": "0.7.0",
+      "license": "MIT",
+      "sha256": "c157e8362fe50ecccddd9b4c9a8f66f3d6360a6197f4da60187b167e56239f30",
+      "bytes": 91755,
+      "tests": "18 Python unit tests passed",
+      "note": "VIDEO DNA SuperCore related source add-on, not the full VIDEO DNA editor runtime. Optional authorized YouTube import, local processing. Original images, nested downloads, publish workflows omitted."
+    },
+    "fezi-telegram-bot-maker": {
+      "package": "downloads/plugins/fezi-telegram-bot-maker.zip",
+      "packageStatus": "Reviewed starter template",
+      "version": "1.0",
+      "license": "MIT",
+      "sha256": "1ff8e927ac45c858f33a9537c78a6eb059f31a98343d9ca2b732d5a1f0de75b1",
+      "bytes": 12715,
+      "tests": "7 Python unit tests passed",
+      "note": "Telegram information bot starter template only; not full Bot Maker or live relay. No real token included."
+    },
+    "fezi-cloudflare-manager": {
+      "package": "downloads/plugins/fezi-cloudflare-manager.zip",
+      "packageStatus": "Reviewed source package",
+      "version": "1.0.1",
+      "license": "MIT",
+      "sha256": "33b4f37e973681ef24d4a43c6fde1f64dfad5903b13bcf9cd94a66e88bb3ce51",
+      "bytes": 18799,
+      "tests": "5 Node mock tests passed",
+      "note": "Local MCP bridge. Real Cloudflare actions require user-supplied credentials and permission; no external calls tested."
+    },
+    "plugin-saz": {
+      "package": "downloads/plugins/plugin-saz.zip",
+      "packageStatus": "Reviewed source package",
+      "version": "1.0.1",
+      "license": "MIT",
+      "sha256": "3b43ad6e186cc52221070b35bc87aefb61fca56b09ceed1d984992d6805b823f",
+      "bytes": 90264,
+      "tests": "6 Python unit tests passed after historical index removal",
+      "note": "Local offline package generator. Historical metadata index reduced to bundled skills; third-party redistribution rights not assumed. No deployment or platform installation."
+    },
+    "fezi-plugins": {
+      "package": "downloads/plugins/fezi-plugins.zip",
+      "packageStatus": "Reviewed related catalog source",
+      "version": "1.0",
+      "license": "MIT",
+      "sha256": "afa0a0a0efb928dba4450a64aa6bd825384c729251636f3a5f9e0cff63d0661d",
+      "bytes": 126338,
+      "tests": "Catalog validator passed",
+      "note": "Legacy FEZI AI public catalog static source; only one documented add-on and one bot template, not the current 42 plugin catalog. Images omitted/replaced with original diagram, nested zip replaced with reviewed source add-on."
+    }
+  },
+  "sharedSkillPack": {
+    "sha256": "2d221192737cbe6e9946f0cfedf50d6690f3e9e1436ca92131698b1f33a58188",
+    "bytes": 4685699,
+    "package": "downloads/fezi-skills-3675.zip"
+  }
+}

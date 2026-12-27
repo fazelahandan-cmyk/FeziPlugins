@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Cloudflare Manager",
+  "slug": "fezi-cloudflare-manager",
+  "catalogNumber": 9,
+  "category": "Developer tools",
+  "description": "Document Cloudflare DNS, Workers, domains and deployment workflows with least-privilege configuration and rollback.",
+  "workflows": [
+    "Inventory authorized zones and projects",
+    "Inspect DNS records and worker configuration",
+    "Prepare reviewed changes",
+    "Verify deployment and rollback readiness"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

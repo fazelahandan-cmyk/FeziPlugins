@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Automation",
+  "slug": "fezi-automation",
+  "catalogNumber": 28,
+  "category": "AI & automation",
+  "description": "Create auditable workflow designs using n8n and reusable skills, with error handling and explicitly scoped service access.",
+  "workflows": [
+    "Map triggers and actions",
+    "Configure least-privilege credentials",
+    "Add retries and validation",
+    "Test before scheduling"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

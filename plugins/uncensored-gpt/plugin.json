@@ -1,0 +1,15 @@
+{
+  "name": "Uncensored GPT",
+  "slug": "uncensored-gpt",
+  "catalogNumber": 35,
+  "category": "AI & automation",
+  "description": "Organize creative dialogue and model selection with transparent capabilities, provider rules and user safety boundaries.",
+  "workflows": [
+    "Choose a suitable model",
+    "Define creative brief",
+    "Review conversational output",
+    "Apply provider and content requirements"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

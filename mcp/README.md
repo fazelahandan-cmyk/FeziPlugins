@@ -1,15 +1,18 @@
-# FEZI Skills MCP
+# FEZI shared catalog MCP (v1.1.0)
 
-This MCP server exposes the public FEZI Studio catalog and **3,675 downloadable skill files** through four tools: `list_plugins`, `get_plugin`, `search_skills`, and `read_skill`.
+This local, read-only MCP service makes the 42 FEZI project profiles, five reviewed source archives and 3,675 shared reference skills discoverable. It does not execute individual plugins, connect accounts, or install anything in ChatGPT.
 
 ## Run locally
 
-```bash
-git clone https://github.com/fazelahandan-cmyk/FeziPlugins.git
-cd FeziPlugins
+Clone the repository with Git, install Node.js 20+ and from its root run:
+
+```sh
 node mcp/server.mjs
+curl http://127.0.0.1:3000/health
 ```
 
-The HTTP MCP endpoint is `http://localhost:3000/mcp`. The health endpoint is `http://localhost:3000/health`. Set `PORT` to change the listening port. A remote ChatGPT connection requires an HTTPS deployment of this server and any account setup required by ChatGPT.
+The HTTP MCP endpoint is `http://127.0.0.1:3000/mcp`. Six tools: `list_plugins`, `get_plugin`, `list_downloads`, `plugin_skills`, `search_skills`, `read_skill`. Skill suggestions use name/topic matching; compatibility is not inferred. The service defaults to loopback and rejects non-local Origin headers.
 
-This server provides skill discovery and skill text. It does not execute individual plugin services such as video generation, payments, or hosting. Those require the corresponding service code and authorized connections.
+To make it available in a remote MCP client, deploy an appropriately hardened HTTPS MCP endpoint with rate limits, valid transport and authentication if needed. ChatGPT remote connectors cannot reach localhost. This repository does not by itself provide a hosted endpoint, a verified ChatGPT installation or a blanket authorization to run external operations.
+
+Local smoke checks: 42 of 42 plugin metadata and skill lookups; manifest 5 source packages; 3,675 skill entries; search and read checks passed. Package checksums and test summaries are in [the public manifest](../docs/downloads/manifest.json).

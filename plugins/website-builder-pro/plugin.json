@@ -1,0 +1,15 @@
+{
+  "name": "Website Builder Pro",
+  "slug": "website-builder-pro",
+  "catalogNumber": 29,
+  "category": "Developer tools",
+  "description": "Plan and build responsive sites and apps from a brief, with accessible layouts, deployment documentation and tests.",
+  "workflows": [
+    "Define pages and user flows",
+    "Create accessible interface",
+    "Implement and test features",
+    "Prepare deployment instructions"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

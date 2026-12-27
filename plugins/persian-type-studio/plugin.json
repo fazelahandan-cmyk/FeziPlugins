@@ -1,0 +1,15 @@
+{
+  "name": "Persian Type Studio",
+  "slug": "persian-type-studio",
+  "catalogNumber": 19,
+  "category": "Creator tools",
+  "description": "Plan Persian typography, RTL text layouts and font choices for publication and digital design.",
+  "workflows": [
+    "Inspect language and font needs",
+    "Choose licensed fonts",
+    "Check shaping and line breaks",
+    "Export reviewed typography assets"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

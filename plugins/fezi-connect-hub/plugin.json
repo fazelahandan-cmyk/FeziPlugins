@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Connect Hub",
+  "slug": "fezi-connect-hub",
+  "catalogNumber": 12,
+  "category": "Developer tools",
+  "description": "Map connections between services and social accounts while identifying authentication scopes, data flow and missing access.",
+  "workflows": [
+    "Inventory required services",
+    "Map permission scopes",
+    "Create an integration plan",
+    "Verify connections without storing plaintext secrets"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

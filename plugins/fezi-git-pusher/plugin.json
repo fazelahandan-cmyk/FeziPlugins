@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Git Pusher",
+  "slug": "fezi-git-pusher",
+  "catalogNumber": 41,
+  "category": "Developer tools",
+  "description": "Prepare reviewed Git pushes and publication to authorized GitHub repositories with checks for secrets and unintended changes.",
+  "workflows": [
+    "Inspect working tree",
+    "Review files and commit contents",
+    "Confirm remote and branch",
+    "Push only when authorized and verify"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

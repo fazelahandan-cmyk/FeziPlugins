@@ -1,0 +1,15 @@
+{
+  "name": "EasyGit",
+  "slug": "easygit",
+  "catalogNumber": 18,
+  "category": "Developer tools",
+  "description": "Simplify daily Git repository operations through understandable branch, commit and review workflows.",
+  "workflows": [
+    "Check repository and branch",
+    "Inspect the diff",
+    "Prepare a meaningful commit",
+    "Review push or pull request before executing"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

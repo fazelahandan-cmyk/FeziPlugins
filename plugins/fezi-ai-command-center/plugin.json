@@ -1,0 +1,15 @@
+{
+  "name": "FEZI AI Command Center",
+  "slug": "fezi-ai-command-center",
+  "catalogNumber": 25,
+  "category": "AI & automation",
+  "description": "Organize AI projects, assigned agents, task state and review evidence in a coherent development workflow.",
+  "workflows": [
+    "Inventory tasks and dependencies",
+    "Define agent roles",
+    "Track milestones and blockers",
+    "Verify completed work against acceptance criteria"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

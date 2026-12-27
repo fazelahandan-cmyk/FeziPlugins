@@ -1,0 +1,15 @@
+{
+  "name": "Replit Websites Deployer",
+  "slug": "replit-websites-deployer",
+  "catalogNumber": 21,
+  "category": "Developer tools",
+  "description": "Plan migration of an authorized Replit website to suitable hosting while preserving dependencies and environment configuration.",
+  "workflows": [
+    "Audit runtime and build instructions",
+    "Check environment variable requirements",
+    "Prepare target host configuration",
+    "Test deployment and rollback"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

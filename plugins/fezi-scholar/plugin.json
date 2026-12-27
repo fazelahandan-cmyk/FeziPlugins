@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Scholar",
+  "slug": "fezi-scholar",
+  "catalogNumber": 11,
+  "category": "Creator tools",
+  "description": "Support multilingual scientific research with reference screening, claims verification and transparent bibliographies.",
+  "workflows": [
+    "Define inclusion criteria",
+    "Gather relevant sources",
+    "Evaluate conflicting evidence",
+    "Produce a cited synthesis"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

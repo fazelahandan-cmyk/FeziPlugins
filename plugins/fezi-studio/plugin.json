@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Studio",
+  "slug": "fezi-studio",
+  "catalogNumber": 38,
+  "category": "Studio & services",
+  "description": "Present the central FEZI Studio collection and connect users to its documented projects, services and release information.",
+  "workflows": [
+    "Browse service categories",
+    "Review individual project pages",
+    "Locate approved resources",
+    "Confirm availability and support details"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

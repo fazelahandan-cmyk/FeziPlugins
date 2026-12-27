@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Web Agent",
+  "slug": "fezi-web-agent",
+  "catalogNumber": 4,
+  "category": "AI & automation",
+  "description": "Research public web sources and organize authorized browser workflows with source citations and explicit action boundaries.",
+  "workflows": [
+    "Identify reliable sources",
+    "Gather relevant evidence",
+    "Summarize findings with references",
+    "Request approval for external actions"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

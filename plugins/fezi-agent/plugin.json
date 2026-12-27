@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Agent",
+  "slug": "fezi-agent",
+  "catalogNumber": 30,
+  "category": "AI & automation",
+  "description": "Coordinate bounded project-building tasks with transparent status, evidence and checkpoints for review.",
+  "workflows": [
+    "Clarify goal and constraints",
+    "Break work into steps",
+    "Execute authorized operations",
+    "Verify outputs and hand off remaining work"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

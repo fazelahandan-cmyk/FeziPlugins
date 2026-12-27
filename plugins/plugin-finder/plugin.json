@@ -1,0 +1,15 @@
+{
+  "name": "Plugin Finder",
+  "slug": "plugin-finder",
+  "catalogNumber": 33,
+  "category": "Developer tools",
+  "description": "Find appropriate plugin or tool candidates using public documentation and check integration prerequisites.",
+  "workflows": [
+    "Describe required capability",
+    "Compare documented tools",
+    "Verify install and permission requirements",
+    "Recommend a tested or clearly unverified option"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Website Controller",
+  "slug": "fezi-website-controller",
+  "catalogNumber": 24,
+  "category": "Developer tools",
+  "description": "Maintain an authorized FEZI Studio website through scoped content updates, quality checks and reversible publishing plans.",
+  "workflows": [
+    "Inspect current site version",
+    "Identify intended edits",
+    "Preview and review changes",
+    "Publish only approved changes and verify"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

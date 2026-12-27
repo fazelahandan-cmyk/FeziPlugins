@@ -1,0 +1,15 @@
+{
+  "name": "Unlimited Email",
+  "slug": "unlimited-email",
+  "catalogNumber": 27,
+  "category": "Studio & services",
+  "description": "Design approved email and alias workflows with clear provider limits, consent, authentication and abuse safeguards.",
+  "workflows": [
+    "Inventory authorized addresses",
+    "Check provider rules",
+    "Configure legitimate aliases or templates",
+    "Review recipients and deliverability"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

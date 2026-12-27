@@ -1,0 +1,15 @@
+{
+  "name": "Super Plugin",
+  "slug": "super-plugin",
+  "catalogNumber": 37,
+  "category": "Developer tools",
+  "description": "Organize multiple plugins and reusable skills into a documented workflow, checking permissions and compatibility.",
+  "workflows": [
+    "Identify needed capabilities",
+    "Select compatible tools",
+    "Map handoffs and access",
+    "Test the combined workflow"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

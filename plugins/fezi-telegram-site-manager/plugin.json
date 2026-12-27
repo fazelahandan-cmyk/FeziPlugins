@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Telegram Site Manager",
+  "slug": "fezi-telegram-site-manager",
+  "catalogNumber": 10,
+  "category": "Developer tools",
+  "description": "Organize authorized website and Telegram bot management with explicit permission and connection checks.",
+  "workflows": [
+    "Identify owned bot and site",
+    "Map required credentials and permissions",
+    "Prepare a scoped workflow",
+    "Test on a private destination"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Tri-Agent",
+  "slug": "fezi-tri-agent",
+  "catalogNumber": 2,
+  "category": "AI & automation",
+  "description": "Coordinate Codex, Claude Code and Hermes Agent as distinct planning, implementation and review roles for an authorized development task.",
+  "workflows": [
+    "Define the task and scope",
+    "Assign separate agent roles",
+    "Compare code reviews and test results",
+    "Merge only reviewed changes"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

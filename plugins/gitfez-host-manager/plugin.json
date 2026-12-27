@@ -1,0 +1,15 @@
+{
+  "name": "GitFez Host Manager",
+  "slug": "gitfez-host-manager",
+  "catalogNumber": 40,
+  "category": "Developer tools",
+  "description": "Coordinate repository, hosting and deployment planning with clear service boundaries and safe operational checks.",
+  "workflows": [
+    "Inspect repository and host settings",
+    "Plan build and secrets configuration",
+    "Validate staging deployment",
+    "Prepare rollback and release notes"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

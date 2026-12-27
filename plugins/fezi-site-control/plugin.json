@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Site Control",
+  "slug": "fezi-site-control",
+  "catalogNumber": 22,
+  "category": "Developer tools",
+  "description": "Review authorized website content, structure and deployment operations directly from a documented workflow.",
+  "workflows": [
+    "Confirm site ownership and access",
+    "Inspect requested change",
+    "Prepare a reversible patch",
+    "Verify the result on the site"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

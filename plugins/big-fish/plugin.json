@@ -1,0 +1,15 @@
+{
+  "name": "Big Fish",
+  "slug": "big-fish",
+  "catalogNumber": 1,
+  "category": "Developer tools",
+  "description": "Present authorized GitHub projects as browsable tool pages with clear dependencies, artifact links and setup guidance.",
+  "workflows": [
+    "Inspect the repository and license",
+    "Inventory public files and dependencies",
+    "Draft overview and download instructions",
+    "Verify each link against the actual artifact"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

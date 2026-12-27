@@ -1,0 +1,15 @@
+{
+  "name": "FEZI AI Shorts Studio",
+  "slug": "fezi-ai-shorts-studio",
+  "catalogNumber": 13,
+  "category": "Creator tools",
+  "description": "Plan short-form social video production with narrative beats, clip selection, captions and platform-specific export requirements.",
+  "workflows": [
+    "Develop a short storyboard",
+    "Choose licensed source media",
+    "Prepare captions and cuts",
+    "Review vertical exports"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

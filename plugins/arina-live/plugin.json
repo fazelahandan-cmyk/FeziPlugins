@@ -1,0 +1,15 @@
+{
+  "name": "Arina Live",
+  "slug": "arina-live",
+  "catalogNumber": 34,
+  "category": "Creator tools",
+  "description": "Plan live avatar presentations and interactive broadcast workflows, including script, audio, moderation and consent.",
+  "workflows": [
+    "Define character and presentation",
+    "Prepare script and licensed assets",
+    "Configure approved live tools",
+    "Review latency and output quality"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

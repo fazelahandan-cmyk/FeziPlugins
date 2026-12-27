@@ -1,0 +1,15 @@
+{
+  "name": "Codex ChatGPT by FEZI",
+  "slug": "codex-chatgpt-by-fezi",
+  "catalogNumber": 3,
+  "category": "Developer tools",
+  "description": "Guide repository development from architecture inspection through small code changes, testing and release notes.",
+  "workflows": [
+    "Inspect project structure",
+    "Propose a focused implementation",
+    "Run available checks",
+    "Prepare a reviewed commit or pull request"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

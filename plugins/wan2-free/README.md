@@ -1,58 +1,33 @@
-<div align="center">
-
-<img src="logo.png" alt="Wan2 Free" width="192">
-
 # Wan2 Free
 
-[FEZI Studio](https://fzi.app) · [Persian Dark Horse](https://persianDarkhorse.com) · [Download logo](logo.png)
+<img src="../../docs/logos/wan2-free.png" width="160" alt="Wan2 Free logo">
 
-</div>
+**Catalog #26 · Creator tools · Documentation-only profile**
 
-## Overview
+Plan video generation using compatible Wan models and available compute while checking costs and model requirements.
 
-Wan2 Free is represented in the FEZI Studio visual collection by the artwork shown above. Named FEZI Studio project; implementation details and source files are pending. This page gives the project a permanent, easy-to-share entry in the catalog and provides a downloadable copy of its icon. The artwork can be used in a listing, announcement, or project documentation with the correct project name.
+## Intended workflows
 
-## Project files
+1. Select a compatible model.
 
-The source code, installation steps, supported platforms, release history, and license have not been supplied for this item. Those sections will be added from its actual project files. Until then, this page serves as a visual identity and catalog entry.
+2. Confirm hardware or provider limits.
 
-## Assets
+3. Prepare a shot prompt.
 
-- [Download the logo as PNG](logo.png)
-- [Browse all FEZI projects](../../README.md)
+4. Inspect generated clips and rights.
 
-## Links
+## What the public materials contain
 
-- [FEZI Studio](https://fzi.app)
-- [Persian Dark Horse](https://persianDarkhorse.com)
+This page documents the intended product scope. The shared skill collection provides reusable instructions; it does not establish a deployed service, a standalone executable, or a tested connector for this profile.
 
-## About Wan2 Free
+- [Download logo](../../docs/logos/wan2-free.png)
 
-**Wan2 Free** focuses on aI video workflows. This page collects its visual identity, official links, and downloadable logo. Feature details will be updated when the project source and documentation are available.
+- [Download the shared 3,675-skill archive](../../docs/downloads/fezi-skills-3675.zip)
 
-## How to use
+## Setup and verification
 
-Prepare a prompt and video settings, then review the output. For current announcements and guidance, check [FEZI Studio](https://fzi.app) and the [Telegram channel](https://t.me/FeziStudio).
+Before trying an integration, check the actual source package, runtime requirements, license, permitted provider access, and documented installation instructions. Use an isolated test project, keep credentials outside source control, and review external changes before publishing. No independent live runtime is claimed.
 
-## Get the catalog files
+## Maintainer
 
-The commands below download this page and its logo:
-
-```bash
-git clone https://github.com/fazelahandan-cmyk/FeziPlugins.git
-cd FeziPlugins/plugins/wan2-free
-```
-
-These commands download catalog assets. Installation instructions for executable plugin code will be added when the source files and official setup steps are available.
-
-## Stay connected
-
-[![Telegram](https://img.shields.io/badge/Telegram-Join%20FeziStudio-26A5E4?logo=telegram&logoColor=white)](https://t.me/FeziStudio)
-
-[Join the FEZI Studio Telegram channel](https://t.me/FeziStudio) for release news and usage guides.
-
-## Download FEZI skills
-
-[⬇ Download the FEZI Studio skill pack (3,675 skills)](../../docs/downloads/fezi-skills-3675.zip)
-
-The skill pack contains instruction files. Executable plugin setup depends on each plugin's published connection and source code.
+Created by FEZI Studio · [fzi.app](https://fzi.app) · [Persian Dark Horse](https://persianDarkhorse.com)

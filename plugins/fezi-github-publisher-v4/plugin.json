@@ -1,0 +1,15 @@
+{
+  "name": "FEZI GitHub Publisher v4",
+  "slug": "fezi-github-publisher-v4",
+  "catalogNumber": 6,
+  "category": "Developer tools",
+  "description": "Prepare repository documentation, source artifacts, metadata and checks before publishing to an authorized GitHub repository.",
+  "workflows": [
+    "Audit files for secrets",
+    "Prepare release notes and asset manifest",
+    "Confirm the target repository and branch",
+    "Validate published artifacts"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

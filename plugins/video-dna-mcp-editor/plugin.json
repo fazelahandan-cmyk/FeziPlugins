@@ -1,0 +1,15 @@
+{
+  "name": "Video DNA MCP Editor",
+  "slug": "video-dna-mcp-editor",
+  "catalogNumber": 8,
+  "category": "Creator tools",
+  "description": "Design repeatable editing recipes for short-form clips, batch processing and media metadata.",
+  "workflows": [
+    "Inventory source clips",
+    "Choose a reusable clip recipe",
+    "Plan captions, framing and audio",
+    "Validate outputs before batch export"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

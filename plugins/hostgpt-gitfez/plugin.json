@@ -1,0 +1,15 @@
+{
+  "name": "HostGPT / GitFez",
+  "slug": "hostgpt-gitfez",
+  "catalogNumber": 42,
+  "category": "Developer tools",
+  "description": "Plan project hosting and deployment through documented build, service configuration and operational checks.",
+  "workflows": [
+    "Inventory application requirements",
+    "Compare hosting capabilities",
+    "Configure a scoped deployment plan",
+    "Validate runtime and domain status"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

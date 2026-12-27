@@ -1,0 +1,15 @@
+{
+  "name": "FEDIKA Video Editor",
+  "slug": "fedika-video-editor",
+  "catalogNumber": 7,
+  "category": "Creator tools",
+  "description": "Plan FFmpeg-based editing from supplied video files, with timeline, audio, captions and export settings.",
+  "workflows": [
+    "Inspect media properties",
+    "Map edits to timeline and filters",
+    "Render a test segment",
+    "Export and inspect the resulting video"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

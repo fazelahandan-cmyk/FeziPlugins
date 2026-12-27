@@ -1,58 +1,33 @@
-<div align="center">
-
-<img src="logo.png" alt="FEZI Pinterest Batch Publisher" width="192">
-
 # FEZI Pinterest Batch Publisher
 
-[FEZI Studio](https://fzi.app) · [Persian Dark Horse](https://persianDarkhorse.com) · [Download logo](logo.png)
+<img src="../../docs/logos/fezi-pinterest-batch-publisher.png" width="160" alt="FEZI Pinterest Batch Publisher logo">
 
-</div>
+**Catalog #15 · Creator tools · Documentation-only profile**
 
-## Overview
+Prepare authorized image collections and descriptive metadata for scheduled or batch Pinterest publication.
 
-FEZI Pinterest Batch Publisher is represented in the FEZI Studio visual collection by the artwork shown above. Named FEZI Studio project; implementation details and source files are pending. This page gives the project a permanent, easy-to-share entry in the catalog and provides a downloadable copy of its icon. The artwork can be used in a listing, announcement, or project documentation with the correct project name.
+## Intended workflows
 
-## Project files
+1. Inventory licensed images.
 
-The source code, installation steps, supported platforms, release history, and license have not been supplied for this item. Those sections will be added from its actual project files. Until then, this page serves as a visual identity and catalog entry.
+2. Draft titles and descriptions.
 
-## Assets
+3. Review target boards and schedule.
 
-- [Download the logo as PNG](logo.png)
-- [Browse all FEZI projects](../../README.md)
+4. Check publication results after approval.
 
-## Links
+## What the public materials contain
 
-- [FEZI Studio](https://fzi.app)
-- [Persian Dark Horse](https://persianDarkhorse.com)
+This page documents the intended product scope. The shared skill collection provides reusable instructions; it does not establish a deployed service, a standalone executable, or a tested connector for this profile.
 
-## About FEZI Pinterest Batch Publisher
+- [Download logo](../../docs/logos/fezi-pinterest-batch-publisher.png)
 
-**FEZI Pinterest Batch Publisher** focuses on preparing batches of Pinterest posts. This page collects its visual identity, official links, and downloadable logo. Feature details will be updated when the project source and documentation are available.
+- [Download the shared 3,675-skill archive](../../docs/downloads/fezi-skills-3675.zip)
 
-## How to use
+## Setup and verification
 
-Prepare images, captions, and publishing destinations for each pin. For current announcements and guidance, check [FEZI Studio](https://fzi.app) and the [Telegram channel](https://t.me/FeziStudio).
+Before trying an integration, check the actual source package, runtime requirements, license, permitted provider access, and documented installation instructions. Use an isolated test project, keep credentials outside source control, and review external changes before publishing. No independent live runtime is claimed.
 
-## Get the catalog files
+## Maintainer
 
-The commands below download this page and its logo:
-
-```bash
-git clone https://github.com/fazelahandan-cmyk/FeziPlugins.git
-cd FeziPlugins/plugins/fezi-pinterest-batch-publisher
-```
-
-These commands download catalog assets. Installation instructions for executable plugin code will be added when the source files and official setup steps are available.
-
-## Stay connected
-
-[![Telegram](https://img.shields.io/badge/Telegram-Join%20FeziStudio-26A5E4?logo=telegram&logoColor=white)](https://t.me/FeziStudio)
-
-[Join the FEZI Studio Telegram channel](https://t.me/FeziStudio) for release news and usage guides.
-
-## Download FEZI skills
-
-[⬇ Download the FEZI Studio skill pack (3,675 skills)](../../docs/downloads/fezi-skills-3675.zip)
-
-The skill pack contains instruction files. Executable plugin setup depends on each plugin's published connection and source code.
+Created by FEZI Studio · [fzi.app](https://fzi.app) · [Persian Dark Horse](https://persianDarkhorse.com)

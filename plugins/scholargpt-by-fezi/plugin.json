@@ -1,0 +1,15 @@
+{
+  "name": "ScholarGPT by FEZI",
+  "slug": "scholargpt-by-fezi",
+  "catalogNumber": 5,
+  "category": "Creator tools",
+  "description": "Structure scholarly research around evidence, reproducible search strategies, source assessment and documented writing.",
+  "workflows": [
+    "Define a research question",
+    "Search relevant scholarly databases",
+    "Compare study methodologies",
+    "Draft a cited literature review"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

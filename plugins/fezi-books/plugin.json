@@ -1,0 +1,15 @@
+{
+  "name": "FEZI Books",
+  "slug": "fezi-books",
+  "catalogNumber": 14,
+  "category": "Creator tools",
+  "description": "Organize Persian OCR, manuscript editing and book workflows with text validation and readable layouts.",
+  "workflows": [
+    "Inspect supplied document pages",
+    "Extract and proofread text",
+    "Structure chapters and typography",
+    "Package the edited manuscript"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

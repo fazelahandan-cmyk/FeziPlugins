@@ -1,0 +1,15 @@
+{
+  "name": "FeziPay",
+  "slug": "fezipay",
+  "catalogNumber": 39,
+  "category": "Studio & services",
+  "description": "Design legitimate payment and invoicing workflows with provider requirements, reconciliation and privacy safeguards.",
+  "workflows": [
+    "Define payment use case",
+    "Review authorized provider capabilities",
+    "Document records and reconciliation",
+    "Test using sandbox transactions"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

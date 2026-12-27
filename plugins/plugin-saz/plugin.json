@@ -1,0 +1,15 @@
+{
+  "name": "Plugin Saz",
+  "slug": "plugin-saz",
+  "catalogNumber": 17,
+  "category": "Developer tools",
+  "description": "Specify reusable plugin, GPT and skill packages with bounded workflows and permission requirements.",
+  "workflows": [
+    "Define intended capabilities",
+    "Draft tool and skill descriptions",
+    "Design minimal scopes and test cases",
+    "Package configuration for review"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}

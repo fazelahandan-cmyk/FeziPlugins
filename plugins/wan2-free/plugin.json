@@ -1,0 +1,15 @@
+{
+  "name": "Wan2 Free",
+  "slug": "wan2-free",
+  "catalogNumber": 26,
+  "category": "Creator tools",
+  "description": "Plan video generation using compatible Wan models and available compute while checking costs and model requirements.",
+  "workflows": [
+    "Select a compatible model",
+    "Confirm hardware or provider limits",
+    "Prepare a shot prompt",
+    "Inspect generated clips and rights"
+  ],
+  "status": "documentation-only",
+  "packageStatus": "Not supplied"
+}
