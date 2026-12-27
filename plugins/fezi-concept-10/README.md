@@ -26,27 +26,27 @@ The source code, installation steps, supported platforms, release history, and l
 - [FEZI Studio](https://fzi.app)
 - [Persian Dark Horse](https://persianDarkhorse.com)
 
-## معرفی و کاربرد
+## About FEZI Concept 10
 
-**FEZI Concept 10** یک طرح تصویری شماره‌گذاری‌شده از مجموعهٔ فضی استودیو است؛ نام و کارکرد رسمی آن هنوز مشخص نشده است. این صفحه لوگوی اختصاصی، پیوندهای رسمی و جایگاه آن در فهرست فضی استودیو را یک‌جا نگه می‌دارد. تصویر محصول را می‌توان از لینک پایین همین صفحه دریافت کرد. توضیح قابلیت‌ها بر اساس نام محصول نوشته شده است و جزئیات فنی پس از دریافت کد و مستندات رسمی افزوده می‌شود.
+**FEZI Concept 10** focuses on a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed.. This page collects its visual identity, official links, and downloadable logo. Feature details will be updated when the project source and documentation are available.
 
-## نحوهٔ استفاده
+## How to use
 
-پس از اعلام نام محصول، این بخش با راهنمای استفادهٔ همان محصول تکمیل می‌شود. برای آخرین اطلاعات و راه ارتباطی، به [وب‌سایت فضی استودیو](https://fzi.app) و [کانال تلگرام](https://t.me/FeziStudio) مراجعه کنید.
+Usage instructions will be added when this concept is identified as a product. For current announcements and guidance, check [FEZI Studio](https://fzi.app) and the [Telegram channel](https://t.me/FeziStudio).
 
-## دریافت فایل‌ها
+## Get the catalog files
 
-دستور زیر فهرست، صفحهٔ معرفی و لوگوی این محصول را دریافت می‌کند:
+The commands below download this page and its logo:
 
 ```bash
 git clone https://github.com/fazelahandan-cmyk/FeziPlugins.git
 cd FeziPlugins/plugins/fezi-concept-10
 ```
 
-این دستور **پلاگین اجرایی را نصب نمی‌کند**. دستور نصب خود پلاگین پس از دریافت فایل‌های کد و راهنمای رسمی به این بخش اضافه می‌شود.
+These commands download catalog assets. Installation instructions for executable plugin code will be added when the source files and official setup steps are available.
 
-## ارتباط با فضی استودیو
+## Stay connected
 
 [![Telegram](https://img.shields.io/badge/Telegram-Join%20FeziStudio-26A5E4?logo=telegram&logoColor=white)](https://t.me/FeziStudio)
 
-برای خبرهای انتشار و راهنمای پلاگین‌ها، [عضو کانال FeziStudio شوید](https://t.me/FeziStudio).
+[Join the FEZI Studio Telegram channel](https://t.me/FeziStudio) for release news and usage guides.
