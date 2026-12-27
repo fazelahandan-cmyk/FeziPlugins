@@ -17,7 +17,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Write a quick start for my project with pnpm-lock.yaml and a dev script. Include the relevant files, install and start commands, and how I can tell it started."
   },
   {
     "name": "FEZI Tri-Agent",
@@ -37,7 +38,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Split my login API change into planning, implementation, and review. Give each role a brief, a merge order, and shared acceptance criteria."
   },
   {
     "name": "Codex ChatGPT by FEZI",
@@ -57,7 +59,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Fix my Python avg(xs) function so it returns None for an empty list. Show the patch and checks for empty and populated lists."
   },
   {
     "name": "FEZI Web Agent",
@@ -77,7 +80,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Compare my two announcements. One says capacity is 50, the other 80, and neither has a date. Show the evidence and what I still need to verify."
   },
   {
     "name": "ScholarGPT by FEZI",
@@ -97,7 +101,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Help me study how sleep affects student concentration. Draft a research question, a search strategy, and criteria for including studies."
   },
   {
     "name": "FEZI GitHub Publisher v4",
@@ -117,7 +122,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Draft my v2 release notes for the price-to-amount rename. Explain the migration and list the files to publish. Keep my .env file out of the release."
   },
   {
     "name": "FEDIKA Video Editor",
@@ -137,7 +143,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Give me an FFmpeg command to cut in.mp4 from second 12 to second 27. Include the expected duration and output filename."
   },
   {
     "name": "Video DNA MCP Editor",
@@ -160,7 +167,8 @@
     "packageStatus": "Reviewed related source add-on",
     "version": "0.7.0",
     "license": "MIT",
-    "packageNote": "VIDEO DNA SuperCore related source add-on, not the full VIDEO DNA editor runtime. Optional authorized YouTube import, local processing. Original images, nested downloads, publish workflows omitted."
+    "packageNote": "VIDEO DNA SuperCore related source add-on, not the full VIDEO DNA editor runtime. Optional authorized YouTube import, local processing. Original images, nested downloads, publish workflows omitted.",
+    "examplePrompt": "Review my clip ranges 0–20, 15–30, and 30–50 seconds. Flag overlaps and propose three distinct clips with output filenames."
   },
   {
     "name": "FEZI Cloudflare Manager",
@@ -183,7 +191,8 @@
     "packageStatus": "Reviewed source package",
     "version": "1.0.1",
     "license": "MIT",
-    "packageNote": "Local MCP bridge. Real Cloudflare actions require user-supplied credentials and permission; no external calls tested."
+    "packageNote": "Local MCP bridge. Real Cloudflare actions require user-supplied credentials and permission; no external calls tested.",
+    "examplePrompt": "My www.example.org has both an A and a CNAME record. Explain the conflict and draft a change, verification, and rollback plan."
   },
   {
     "name": "FEZI Telegram Site Manager",
@@ -203,7 +212,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Design a status command for my Telegram bot. My website returns HTTP 200, but the webhook has no data. Show the user message and failure states."
   },
   {
     "name": "FEZI Scholar",
@@ -223,7 +233,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Normalize doi:10.1234/ABC and https://doi.org/10.1234/abc without web access. Show duplicates and label which details remain unverified."
   },
   {
     "name": "FEZI Connect Hub",
@@ -243,7 +254,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "My account connection can read data, but publishing returns HTTP 403. Help me check permissions and propose the next verification step."
   },
   {
     "name": "FEZI AI Shorts Studio",
@@ -263,7 +275,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Plan a 20-second short for my bookstore in three shots. Give me timing, narration, and captions."
   },
   {
     "name": "FEZI Books",
@@ -283,7 +296,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Clean up this OCR from page 7 of my book: كتاب را مي خوانم [ناخوانا] A-12. Preserve the unclear passage and show what you corrected."
   },
   {
     "name": "FEZI Pinterest Batch Publisher",
@@ -303,7 +317,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Prepare a Pinterest CSV draft for my Nature board. a.jpg and b.jpg have the same hash. Flag the duplicate and show which item is ready for review."
   },
   {
     "name": "FEZI Plugins",
@@ -326,7 +341,8 @@
     "packageStatus": "Reviewed related catalog source",
     "version": "1.0",
     "license": "MIT",
-    "packageNote": "Legacy FEZI AI public catalog static source; only one documented add-on and one bot template, not the current 42 plugin catalog. Images omitted/replaced with original diagram, nested zip replaced with reviewed source add-on."
+    "packageNote": "Legacy FEZI AI public catalog static source; only one documented add-on and one bot template, not the current 42 plugin catalog. Images omitted/replaced with original diagram, nested zip replaced with reviewed source add-on.",
+    "examplePrompt": "Compare my two plugin packages, one with a PDF and one with a SKILL.md. Tell me what each contains and what evidence would establish a live connection."
   },
   {
     "name": "Plugin Saz",
@@ -349,7 +365,8 @@
     "packageStatus": "Reviewed source package",
     "version": "1.0.1",
     "license": "MIT",
-    "packageNote": "Local offline package generator. Historical metadata index reduced to bundled skills; third-party redistribution rights not assumed. No deployment or platform installation."
+    "packageNote": "Local offline package generator. Historical metadata index reduced to bundled skills; third-party redistribution rights not assumed. No deployment or platform installation.",
+    "examplePrompt": "Build a local starter plugin that summarizes text I paste. Show the project tree, file contents, a sample request, and a local setup check."
   },
   {
     "name": "EasyGit",
@@ -369,7 +386,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "My project ZIP has app/package.json, app/node_modules, and app/.env. Tell me what to commit, write the .gitignore, and outline my first commit."
   },
   {
     "name": "Persian Type Studio",
@@ -389,7 +407,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Make my heading «نسخه FEZI v2.1 مي آيد» right-to-left in HTML. Keep the product name and version readable, and give me a small CSS example."
   },
   {
     "name": "FEZI AI",
@@ -409,7 +428,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Which FEZI tool fits my DOI cleanup task? Recommend one, explain what I need to provide, and write my first prompt."
   },
   {
     "name": "Replit Websites Deployer",
@@ -429,7 +449,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "My Node app on Replit stores images in a local uploads folder. Show what I should change before moving to a host with temporary storage."
   },
   {
     "name": "FEZI Site Control",
@@ -449,7 +470,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "My save button can be clicked repeatedly while the request is pending. Show a focused fix and how I can reproduce and verify it."
   },
   {
     "name": "Plugin Boss",
@@ -469,7 +491,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Design a read-only reviewer role for my contract review workflow. Give me the permissions and two acceptance checks."
   },
   {
     "name": "FEZI Website Controller",
@@ -489,7 +512,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Use the Arina README to assess guest access to a featured image. Show documented roles and routes, and distinguish them from what requires testing."
   },
   {
     "name": "FEZI AI Command Center",
@@ -509,7 +533,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "My release depends on tests, tests depend on an API, and the API depends on the release. Identify the cycle and propose a workable order."
   },
   {
     "name": "Wan2 Free",
@@ -529,7 +554,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Write a prompt for my five-second vertical video of a cup rotating on a table. Describe the movement, framing, and how to judge the result."
   },
   {
     "name": "Unlimited Email",
@@ -549,7 +575,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Draft a short email to follow up on my invoice. Give me a subject and body with a placeholder for the recipient."
   },
   {
     "name": "FEZI Automation",
@@ -569,7 +596,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Design an n8n workflow for my order webhook that handles a repeated event_id. Include the nodes and sample success and duplicate inputs."
   },
   {
     "name": "Website Builder Pro",
@@ -589,7 +617,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Build a Persian landing page for my café with an English language toggle. Give me the files and instructions to preview the page."
   },
   {
     "name": "FEZI Agent",
@@ -609,7 +638,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Create a task tracker CSV for me with title, owner, and status columns and two example rows. Show me how to use it."
   },
   {
     "name": "FEZI Telegram Bot Maker",
@@ -632,7 +662,8 @@
     "packageStatus": "Reviewed starter template",
     "version": "1.0",
     "license": "MIT",
-    "packageNote": "Telegram information bot starter template only; not full Bot Maker or live relay. No real token included."
+    "packageNote": "Telegram information bot starter template only; not full Bot Maker or live relay. No real token included.",
+    "examplePrompt": "Create starter code for my Telegram bot with /start and /help using polling. Read BOT_TOKEN from the environment and show how to try it locally."
   },
   {
     "name": "Skill Creator",
@@ -652,7 +683,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Write a reusable SKILL.md for summarizing my meeting notes. Include when to invoke it, the expected output, and a sample input."
   },
   {
     "name": "Plugin Finder",
@@ -672,7 +704,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Assess whether I can redistribute code from a public repository with no LICENSE in my plugin. Show the evidence and what permission I would need."
   },
   {
     "name": "Arina Live",
@@ -692,7 +725,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Plan my one-minute Arina introduction. Give me a timed rundown, sample audience replies, and a fallback message if the stream disconnects."
   },
   {
     "name": "Uncensored GPT",
@@ -712,7 +746,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Rewrite “The train arrived at five” for my story in two tones, humorous and mysterious. Explain when I might choose each."
   },
   {
     "name": "FEZI Studio Premium",
@@ -732,7 +767,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "My system receives 12 jobs per minute and each job takes 20 seconds. Estimate the minimum concurrency and flag where I need headroom."
   },
   {
     "name": "Super Plugin",
@@ -752,7 +788,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Help me merge two skills with the same name and different instructions. Compare them, recommend a way to resolve the conflict, and give me a compatibility check."
   },
   {
     "name": "FEZI Studio",
@@ -772,7 +809,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Draft a Persian navigation menu for my five Arina and FEZI Studio pages. Include route labels and a mobile layout, and mark service status as unknown."
   },
   {
     "name": "FeziPay",
@@ -792,7 +830,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "My test events include e1 twice for transaction t1, a successful payment of 12,000 rials. Deduplicate them and show the draft reconciliation total."
   },
   {
     "name": "GitFez Host Manager",
@@ -812,7 +851,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "My proxy returns 502. My app listens on port 3000 and the upstream points to port 4000. Explain what to verify and how to roll back."
   },
   {
     "name": "FEZI Git Pusher",
@@ -832,7 +872,8 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "My staged changes include app.js and .env. Show me how to unstage .env, review app.js, and prepare the commit."
   },
   {
     "name": "HostGPT / GitFez",
@@ -852,6 +893,7 @@
     "skills": "downloads/fezi-skills-3675.zip",
     "status": "documentation-only",
     "package": null,
-    "packageStatus": "Not supplied"
+    "packageStatus": "Not supplied",
+    "examplePrompt": "Build a deployment status card for my project. Build B succeeded, but live traffic still reaches version A. Include sample JSON and explain when to update each status."
   }
 ]

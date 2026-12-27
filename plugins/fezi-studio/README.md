@@ -26,6 +26,10 @@ This page documents the intended product scope. The shared skill collection prov
 
 Before trying an integration, check the actual source package, runtime requirements, license, permitted provider access, and documented installation instructions. Use an isolated test project, keep credentials outside source control, and review external changes before publishing. No independent live runtime is claimed.
 
+## Example request
+
+> Draft a Persian navigation menu for my five Arina and FEZI Studio pages. Include route labels and a mobile layout, and mark service status as unknown.
+
 ## MCP skill lookup
 
 Start the [shared local MCP server](../../mcp/README.md), then run this command to find reference skills for this project.

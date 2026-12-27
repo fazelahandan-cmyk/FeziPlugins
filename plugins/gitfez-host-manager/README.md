@@ -26,6 +26,10 @@ This page documents the intended product scope. The shared skill collection prov
 
 Before trying an integration, check the actual source package, runtime requirements, license, permitted provider access, and documented installation instructions. Use an isolated test project, keep credentials outside source control, and review external changes before publishing. No independent live runtime is claimed.
 
+## Example request
+
+> My proxy returns 502. My app listens on port 3000 and the upstream points to port 4000. Explain what to verify and how to roll back.
+
 ## MCP skill lookup
 
 Start the [shared local MCP server](../../mcp/README.md), then run this command to find reference skills for this project.

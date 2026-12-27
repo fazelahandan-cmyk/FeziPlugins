@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/fezi-studio-logo.png" width="144" alt="FEZI Studio"></p>
+<p align="center"><img src="docs/logos/fezi-plugins.png" width="144" alt="FEZI Plugins"></p>
 
 <h1 align="center">FEZI Studio Plugins</h1>
 
@@ -115,6 +115,10 @@ Present authorized GitHub projects as browsable tool pages with clear dependenci
 3. Draft overview and download instructions.
 4. Verify each link against the actual artifact.
 
+**Example request**
+
+> Write a quick start for my project with pnpm-lock.yaml and a dev script. Include the relevant files, install and start commands, and how I can tell it started.
+
 **MCP skill lookup**
 
 ```sh
@@ -138,6 +142,10 @@ Coordinate Codex, Claude Code and Hermes Agent as distinct planning, implementat
 2. Assign separate agent roles.
 3. Compare code reviews and test results.
 4. Merge only reviewed changes.
+
+**Example request**
+
+> Split my login API change into planning, implementation, and review. Give each role a brief, a merge order, and shared acceptance criteria.
 
 **MCP skill lookup**
 
@@ -163,6 +171,10 @@ Guide repository development from architecture inspection through small code cha
 3. Run available checks.
 4. Prepare a reviewed commit or pull request.
 
+**Example request**
+
+> Fix my Python avg(xs) function so it returns None for an empty list. Show the patch and checks for empty and populated lists.
+
 **MCP skill lookup**
 
 ```sh
@@ -186,6 +198,10 @@ Research public web sources and organize authorized browser workflows with sourc
 2. Gather relevant evidence.
 3. Summarize findings with references.
 4. Request approval for external actions.
+
+**Example request**
+
+> Compare my two announcements. One says capacity is 50, the other 80, and neither has a date. Show the evidence and what I still need to verify.
 
 **MCP skill lookup**
 
@@ -211,6 +227,10 @@ Structure scholarly research around evidence, reproducible search strategies, so
 3. Compare study methodologies.
 4. Draft a cited literature review.
 
+**Example request**
+
+> Help me study how sleep affects student concentration. Draft a research question, a search strategy, and criteria for including studies.
+
 **MCP skill lookup**
 
 ```sh
@@ -234,6 +254,10 @@ Prepare repository documentation, source artifacts, metadata and checks before p
 2. Prepare release notes and asset manifest.
 3. Confirm the target repository and branch.
 4. Validate published artifacts.
+
+**Example request**
+
+> Draft my v2 release notes for the price-to-amount rename. Explain the migration and list the files to publish. Keep my .env file out of the release.
 
 **MCP skill lookup**
 
@@ -259,6 +283,10 @@ Plan FFmpeg-based editing from supplied video files, with timeline, audio, capti
 3. Render a test segment.
 4. Export and inspect the resulting video.
 
+**Example request**
+
+> Give me an FFmpeg command to cut in.mp4 from second 12 to second 27. Include the expected duration and output filename.
+
 **MCP skill lookup**
 
 ```sh
@@ -282,6 +310,10 @@ Design repeatable editing recipes for short-form clips, batch processing and med
 2. Choose a reusable clip recipe.
 3. Plan captions, framing and audio.
 4. Validate outputs before batch export.
+
+**Example request**
+
+> Review my clip ranges 0–20, 15–30, and 30–50 seconds. Flag overlaps and propose three distinct clips with output filenames.
 
 **MCP skill lookup**
 
@@ -309,6 +341,10 @@ Document Cloudflare DNS, Workers, domains and deployment workflows with least-pr
 3. Prepare reviewed changes.
 4. Verify deployment and rollback readiness.
 
+**Example request**
+
+> My www.example.org has both an A and a CNAME record. Explain the conflict and draft a change, verification, and rollback plan.
+
 **MCP skill lookup**
 
 ```sh
@@ -335,6 +371,10 @@ Organize authorized website and Telegram bot management with explicit permission
 3. Prepare a scoped workflow.
 4. Test on a private destination.
 
+**Example request**
+
+> Design a status command for my Telegram bot. My website returns HTTP 200, but the webhook has no data. Show the user message and failure states.
+
 **MCP skill lookup**
 
 ```sh
@@ -358,6 +398,10 @@ Support multilingual scientific research with reference screening, claims verifi
 2. Gather relevant sources.
 3. Evaluate conflicting evidence.
 4. Produce a cited synthesis.
+
+**Example request**
+
+> Normalize doi:10.1234/ABC and https://doi.org/10.1234/abc without web access. Show duplicates and label which details remain unverified.
 
 **MCP skill lookup**
 
@@ -383,6 +427,10 @@ Map connections between services and social accounts while identifying authentic
 3. Create an integration plan.
 4. Verify connections without storing plaintext secrets.
 
+**Example request**
+
+> My account connection can read data, but publishing returns HTTP 403. Help me check permissions and propose the next verification step.
+
 **MCP skill lookup**
 
 ```sh
@@ -406,6 +454,10 @@ Plan short-form social video production with narrative beats, clip selection, ca
 2. Choose licensed source media.
 3. Prepare captions and cuts.
 4. Review vertical exports.
+
+**Example request**
+
+> Plan a 20-second short for my bookstore in three shots. Give me timing, narration, and captions.
 
 **MCP skill lookup**
 
@@ -431,6 +483,10 @@ Organize Persian OCR, manuscript editing and book workflows with text validation
 3. Structure chapters and typography.
 4. Package the edited manuscript.
 
+**Example request**
+
+> Clean up this OCR from page 7 of my book: كتاب را مي خوانم [ناخوانا] A-12. Preserve the unclear passage and show what you corrected.
+
 **MCP skill lookup**
 
 ```sh
@@ -455,6 +511,10 @@ Prepare authorized image collections and descriptive metadata for scheduled or b
 3. Review target boards and schedule.
 4. Check publication results after approval.
 
+**Example request**
+
+> Prepare a Pinterest CSV draft for my Nature board. a.jpg and b.jpg have the same hash. Flag the duplicate and show which item is ready for review.
+
 **MCP skill lookup**
 
 ```sh
@@ -478,6 +538,10 @@ Provide a browsable, accurate index of FEZI plugin documentation, assets and reu
 2. Review scope and prerequisites.
 3. Download available documentation or assets.
 4. Verify runtime status before connection.
+
+**Example request**
+
+> Compare my two plugin packages, one with a PDF and one with a SKILL.md. Tell me what each contains and what evidence would establish a live connection.
 
 **MCP skill lookup**
 
@@ -505,6 +569,10 @@ Specify reusable plugin, GPT and skill packages with bounded workflows and permi
 3. Design minimal scopes and test cases.
 4. Package configuration for review.
 
+**Example request**
+
+> Build a local starter plugin that summarizes text I paste. Show the project tree, file contents, a sample request, and a local setup check.
+
 **MCP skill lookup**
 
 ```sh
@@ -531,6 +599,10 @@ Simplify daily Git repository operations through understandable branch, commit a
 3. Prepare a meaningful commit.
 4. Review push or pull request before executing.
 
+**Example request**
+
+> My project ZIP has app/package.json, app/node_modules, and app/.env. Tell me what to commit, write the .gitignore, and outline my first commit.
+
 **MCP skill lookup**
 
 ```sh
@@ -554,6 +626,10 @@ Plan Persian typography, RTL text layouts and font choices for publication and d
 2. Choose licensed fonts.
 3. Check shaping and line breaks.
 4. Export reviewed typography assets.
+
+**Example request**
+
+> Make my heading «نسخه FEZI v2.1 مي آيد» right-to-left in HTML. Keep the product name and version readable, and give me a small CSS example.
 
 **MCP skill lookup**
 
@@ -579,6 +655,10 @@ Organize AI tool choices and workflows based on task, provider availability, cos
 3. Select a bounded workflow.
 4. Review output quality and cost.
 
+**Example request**
+
+> Which FEZI tool fits my DOI cleanup task? Recommend one, explain what I need to provide, and write my first prompt.
+
 **MCP skill lookup**
 
 ```sh
@@ -602,6 +682,10 @@ Plan migration of an authorized Replit website to suitable hosting while preserv
 2. Check environment variable requirements.
 3. Prepare target host configuration.
 4. Test deployment and rollback.
+
+**Example request**
+
+> My Node app on Replit stores images in a local uploads folder. Show what I should change before moving to a host with temporary storage.
 
 **MCP skill lookup**
 
@@ -627,6 +711,10 @@ Review authorized website content, structure and deployment operations directly 
 3. Prepare a reversible patch.
 4. Verify the result on the site.
 
+**Example request**
+
+> My save button can be clicked repeatedly while the request is pending. Show a focused fix and how I can reproduce and verify it.
+
 **MCP skill lookup**
 
 ```sh
@@ -650,6 +738,10 @@ Design specialized agent responsibilities and coordinate tools with explicit bou
 2. Assign compatible agents and permissions.
 3. Set evidence and quality gates.
 4. Review completed outputs.
+
+**Example request**
+
+> Design a read-only reviewer role for my contract review workflow. Give me the permissions and two acceptance checks.
 
 **MCP skill lookup**
 
@@ -675,6 +767,10 @@ Maintain an authorized FEZI Studio website through scoped content updates, quali
 3. Preview and review changes.
 4. Publish only approved changes and verify.
 
+**Example request**
+
+> Use the Arina README to assess guest access to a featured image. Show documented roles and routes, and distinguish them from what requires testing.
+
 **MCP skill lookup**
 
 ```sh
@@ -698,6 +794,10 @@ Organize AI projects, assigned agents, task state and review evidence in a coher
 2. Define agent roles.
 3. Track milestones and blockers.
 4. Verify completed work against acceptance criteria.
+
+**Example request**
+
+> My release depends on tests, tests depend on an API, and the API depends on the release. Identify the cycle and propose a workable order.
 
 **MCP skill lookup**
 
@@ -723,6 +823,10 @@ Plan video generation using compatible Wan models and available compute while ch
 3. Prepare a shot prompt.
 4. Inspect generated clips and rights.
 
+**Example request**
+
+> Write a prompt for my five-second vertical video of a cup rotating on a table. Describe the movement, framing, and how to judge the result.
+
 **MCP skill lookup**
 
 ```sh
@@ -746,6 +850,10 @@ Design approved email and alias workflows with clear provider limits, consent, a
 2. Check provider rules.
 3. Configure legitimate aliases or templates.
 4. Review recipients and deliverability.
+
+**Example request**
+
+> Draft a short email to follow up on my invoice. Give me a subject and body with a placeholder for the recipient.
 
 **MCP skill lookup**
 
@@ -771,6 +879,10 @@ Create auditable workflow designs using n8n and reusable skills, with error hand
 3. Add retries and validation.
 4. Test before scheduling.
 
+**Example request**
+
+> Design an n8n workflow for my order webhook that handles a repeated event_id. Include the nodes and sample success and duplicate inputs.
+
 **MCP skill lookup**
 
 ```sh
@@ -794,6 +906,10 @@ Plan and build responsive sites and apps from a brief, with accessible layouts, 
 2. Create accessible interface.
 3. Implement and test features.
 4. Prepare deployment instructions.
+
+**Example request**
+
+> Build a Persian landing page for my café with an English language toggle. Give me the files and instructions to preview the page.
 
 **MCP skill lookup**
 
@@ -819,6 +935,10 @@ Coordinate bounded project-building tasks with transparent status, evidence and 
 3. Execute authorized operations.
 4. Verify outputs and hand off remaining work.
 
+**Example request**
+
+> Create a task tracker CSV for me with title, owner, and status columns and two example rows. Show me how to use it.
+
 **MCP skill lookup**
 
 ```sh
@@ -842,6 +962,10 @@ Design Telegram bots and Mini Apps with documented message flows, authorization 
 2. Check Bot API permissions.
 3. Implement and test flows.
 4. Deploy with protected secrets.
+
+**Example request**
+
+> Create starter code for my Telegram bot with /start and /help using polling. Read BOT_TOKEN from the environment and show how to try it locally.
 
 **MCP skill lookup**
 
@@ -869,6 +993,10 @@ Develop reusable agent skills with focused instructions, clear input and output 
 3. Construct representative tests.
 4. Refine documentation and limitations.
 
+**Example request**
+
+> Write a reusable SKILL.md for summarizing my meeting notes. Include when to invoke it, the expected output, and a sample input.
+
 **MCP skill lookup**
 
 ```sh
@@ -892,6 +1020,10 @@ Find appropriate plugin or tool candidates using public documentation and check 
 2. Compare documented tools.
 3. Verify install and permission requirements.
 4. Recommend a tested or clearly unverified option.
+
+**Example request**
+
+> Assess whether I can redistribute code from a public repository with no LICENSE in my plugin. Show the evidence and what permission I would need.
 
 **MCP skill lookup**
 
@@ -917,6 +1049,10 @@ Plan live avatar presentations and interactive broadcast workflows, including sc
 3. Configure approved live tools.
 4. Review latency and output quality.
 
+**Example request**
+
+> Plan my one-minute Arina introduction. Give me a timed rundown, sample audience replies, and a fallback message if the stream disconnects.
+
 **MCP skill lookup**
 
 ```sh
@@ -940,6 +1076,10 @@ Organize creative dialogue and model selection with transparent capabilities, pr
 2. Define creative brief.
 3. Review conversational output.
 4. Apply provider and content requirements.
+
+**Example request**
+
+> Rewrite “The train arrived at five” for my story in two tones, humorous and mysterious. Explain when I might choose each.
 
 **MCP skill lookup**
 
@@ -965,6 +1105,10 @@ Coordinate advanced development and deployment workflows with clear component av
 3. Plan development and deployment.
 4. Verify each integration.
 
+**Example request**
+
+> My system receives 12 jobs per minute and each job takes 20 seconds. Estimate the minimum concurrency and flag where I need headroom.
+
 **MCP skill lookup**
 
 ```sh
@@ -988,6 +1132,10 @@ Organize multiple plugins and reusable skills into a documented workflow, checki
 2. Select compatible tools.
 3. Map handoffs and access.
 4. Test the combined workflow.
+
+**Example request**
+
+> Help me merge two skills with the same name and different instructions. Compare them, recommend a way to resolve the conflict, and give me a compatibility check.
 
 **MCP skill lookup**
 
@@ -1013,6 +1161,10 @@ Present the central FEZI Studio collection and connect users to its documented p
 3. Locate approved resources.
 4. Confirm availability and support details.
 
+**Example request**
+
+> Draft a Persian navigation menu for my five Arina and FEZI Studio pages. Include route labels and a mobile layout, and mark service status as unknown.
+
 **MCP skill lookup**
 
 ```sh
@@ -1036,6 +1188,10 @@ Design legitimate payment and invoicing workflows with provider requirements, re
 2. Review authorized provider capabilities.
 3. Document records and reconciliation.
 4. Test using sandbox transactions.
+
+**Example request**
+
+> My test events include e1 twice for transaction t1, a successful payment of 12,000 rials. Deduplicate them and show the draft reconciliation total.
 
 **MCP skill lookup**
 
@@ -1061,6 +1217,10 @@ Coordinate repository, hosting and deployment planning with clear service bounda
 3. Validate staging deployment.
 4. Prepare rollback and release notes.
 
+**Example request**
+
+> My proxy returns 502. My app listens on port 3000 and the upstream points to port 4000. Explain what to verify and how to roll back.
+
 **MCP skill lookup**
 
 ```sh
@@ -1085,6 +1245,10 @@ Prepare reviewed Git pushes and publication to authorized GitHub repositories wi
 3. Confirm remote and branch.
 4. Push only when authorized and verify.
 
+**Example request**
+
+> My staged changes include app.js and .env. Show me how to unstage .env, review app.js, and prepare the commit.
+
 **MCP skill lookup**
 
 ```sh
@@ -1108,6 +1272,10 @@ Plan project hosting and deployment through documented build, service configurat
 2. Compare hosting capabilities.
 3. Configure a scoped deployment plan.
 4. Validate runtime and domain status.
+
+**Example request**
+
+> Build a deployment status card for my project. Build B succeeded, but live traffic still reaches version A. Include sample JSON and explain when to update each status.
 
 **MCP skill lookup**
 
