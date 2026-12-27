@@ -50,3 +50,9 @@ These commands download catalog assets. Installation instructions for executable
 [![Telegram](https://img.shields.io/badge/Telegram-Join%20FeziStudio-26A5E4?logo=telegram&logoColor=white)](https://t.me/FeziStudio)
 
 [Join the FEZI Studio Telegram channel](https://t.me/FeziStudio) for release news and usage guides.
+
+## Download FEZI skills
+
+[⬇ Download the FEZI Studio skill pack (3,675 skills)](../../docs/downloads/fezi-skills-3675.zip)
+
+The skill pack contains instruction files. Executable plugin setup depends on each plugin's published connection and source code.
