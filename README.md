@@ -16,6 +16,14 @@
 
 This repository brings the FEZI Studio collection into one browsable index. Each entry has its own page and downloadable logo. Product source code and installation instructions will be linked after the corresponding files are supplied. Entries numbered as visual concepts have no verified product name yet.
 
+## Download FEZI skills
+
+The source master archive contains **3,699 files**, including **3,690 `SKILL.md` files**. This public download includes the **3,675 FEZI skills** under `skills/`; 15 external reference skills and non-skill master files are excluded.
+
+[⬇ Download the FEZI skills ZIP](docs/downloads/fezi-skills-3675.zip)
+
+These are skill instruction files. Installing or running the underlying plugins requires their executable source and service connections. The 42 project pages and logos are listed below.
+
 ## Catalog
 
 ### AI & automation
