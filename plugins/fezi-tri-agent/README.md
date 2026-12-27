@@ -4,6 +4,10 @@
 
 Coordinate Codex, Claude Code and Hermes Agent as distinct planning, implementation and review roles for an authorized development task.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Define the task and scope.

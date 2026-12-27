@@ -4,6 +4,10 @@
 
 Organize creative dialogue and model selection with transparent capabilities, provider rules and user safety boundaries.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Choose a suitable model.

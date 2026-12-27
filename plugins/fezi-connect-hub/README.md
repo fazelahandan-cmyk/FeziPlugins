@@ -4,6 +4,10 @@
 
 Map connections between services and social accounts while identifying authentication scopes, data flow and missing access.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inventory required services.

@@ -4,6 +4,10 @@
 
 Organize multiple plugins and reusable skills into a documented workflow, checking permissions and compatibility.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Identify needed capabilities.

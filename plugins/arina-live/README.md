@@ -4,6 +4,10 @@
 
 Plan live avatar presentations and interactive broadcast workflows, including script, audio, moderation and consent.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Define character and presentation.

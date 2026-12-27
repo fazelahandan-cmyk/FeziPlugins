@@ -4,6 +4,10 @@
 
 Simplify daily Git repository operations through understandable branch, commit and review workflows.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Check repository and branch.

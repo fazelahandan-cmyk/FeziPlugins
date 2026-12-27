@@ -4,6 +4,10 @@
 
 Review authorized website content, structure and deployment operations directly from a documented workflow.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Confirm site ownership and access.

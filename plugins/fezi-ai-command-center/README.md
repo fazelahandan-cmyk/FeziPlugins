@@ -4,6 +4,10 @@
 
 Organize AI projects, assigned agents, task state and review evidence in a coherent development workflow.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inventory tasks and dependencies.

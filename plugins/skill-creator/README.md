@@ -4,6 +4,10 @@
 
 Develop reusable agent skills with focused instructions, clear input and output contracts, and validation examples.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Define skill scope.

@@ -4,6 +4,10 @@
 
 Provide a browsable, accurate index of FEZI plugin documentation, assets and reusable skills.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Find a matching tool.

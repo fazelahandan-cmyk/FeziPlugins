@@ -4,6 +4,10 @@
 
 Present the central FEZI Studio collection and connect users to its documented projects, services and release information.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Browse service categories.

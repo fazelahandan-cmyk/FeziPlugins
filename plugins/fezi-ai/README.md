@@ -4,6 +4,10 @@
 
 Organize AI tool choices and workflows based on task, provider availability, cost and required permissions.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Describe the task.

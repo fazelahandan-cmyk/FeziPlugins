@@ -4,6 +4,10 @@
 
 Plan video generation using compatible Wan models and available compute while checking costs and model requirements.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Select a compatible model.

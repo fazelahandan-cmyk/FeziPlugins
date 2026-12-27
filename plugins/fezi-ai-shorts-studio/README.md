@@ -4,6 +4,10 @@
 
 Plan short-form social video production with narrative beats, clip selection, captions and platform-specific export requirements.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Develop a short storyboard.

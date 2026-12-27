@@ -4,6 +4,10 @@
 
 Prepare authorized image collections and descriptive metadata for scheduled or batch Pinterest publication.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inventory licensed images.

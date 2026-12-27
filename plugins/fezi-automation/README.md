@@ -4,6 +4,10 @@
 
 Create auditable workflow designs using n8n and reusable skills, with error handling and explicitly scoped service access.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Map triggers and actions.

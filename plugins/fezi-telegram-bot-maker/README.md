@@ -4,6 +4,10 @@
 
 Design Telegram bots and Mini Apps with documented message flows, authorization and safe credential handling.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Define supported commands.

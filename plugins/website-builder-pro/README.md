@@ -4,6 +4,10 @@
 
 Plan and build responsive sites and apps from a brief, with accessible layouts, deployment documentation and tests.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Define pages and user flows.

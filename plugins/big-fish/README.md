@@ -4,6 +4,10 @@
 
 Present authorized GitHub projects as browsable tool pages with clear dependencies, artifact links and setup guidance.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inspect the repository and license.

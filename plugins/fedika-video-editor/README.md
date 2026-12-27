@@ -4,6 +4,10 @@
 
 Plan FFmpeg-based editing from supplied video files, with timeline, audio, captions and export settings.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inspect media properties.

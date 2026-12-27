@@ -4,6 +4,10 @@
 
 Design repeatable editing recipes for short-form clips, batch processing and media metadata.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inventory source clips.

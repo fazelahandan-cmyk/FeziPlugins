@@ -4,6 +4,10 @@
 
 Find appropriate plugin or tool candidates using public documentation and check integration prerequisites.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Describe required capability.

@@ -4,6 +4,10 @@
 
 Design specialized agent responsibilities and coordinate tools with explicit boundaries, quality checks and handoffs.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Break the goal into tasks.

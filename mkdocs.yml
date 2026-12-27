@@ -1,0 +1,15 @@
+site_name: FEZI AI Plugins
+site_description: FEZI Studio project catalog and Agent Skills by Fazel Esmaeilzadeh
+site_author: Fazel Esmaeilzadeh
+repo_url: https://github.com/fazelahandan-cmyk/FeziPlugins
+docs_dir: handbook
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: deep purple
+    accent: teal
+nav:
+  - Projects: index.md
+  - Installation: installation.md
+  - MCP API and compatibility: mcp.md

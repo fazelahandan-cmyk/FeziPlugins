@@ -4,6 +4,10 @@
 
 Coordinate bounded project-building tasks with transparent status, evidence and checkpoints for review.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Clarify goal and constraints.

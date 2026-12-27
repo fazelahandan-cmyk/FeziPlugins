@@ -4,6 +4,10 @@
 
 Coordinate repository, hosting and deployment planning with clear service boundaries and safe operational checks.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inspect repository and host settings.

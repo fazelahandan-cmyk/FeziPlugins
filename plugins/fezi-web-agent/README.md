@@ -4,6 +4,10 @@
 
 Research public web sources and organize authorized browser workflows with source citations and explicit action boundaries.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Identify reliable sources.

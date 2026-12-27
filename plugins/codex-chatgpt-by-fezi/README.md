@@ -4,6 +4,10 @@
 
 Guide repository development from architecture inspection through small code changes, testing and release notes.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inspect project structure.

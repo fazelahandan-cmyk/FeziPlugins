@@ -4,6 +4,10 @@
 
 Plan project hosting and deployment through documented build, service configuration and operational checks.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inventory application requirements.

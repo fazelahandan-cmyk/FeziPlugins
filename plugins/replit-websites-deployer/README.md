@@ -4,6 +4,10 @@
 
 Plan migration of an authorized Replit website to suitable hosting while preserving dependencies and environment configuration.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Audit runtime and build instructions.

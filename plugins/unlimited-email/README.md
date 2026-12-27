@@ -4,6 +4,10 @@
 
 Design approved email and alias workflows with clear provider limits, consent, authentication and abuse safeguards.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inventory authorized addresses.

@@ -4,6 +4,10 @@
 
 Maintain an authorized FEZI Studio website through scoped content updates, quality checks and reversible publishing plans.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inspect current site version.

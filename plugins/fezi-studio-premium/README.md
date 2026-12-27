@@ -4,6 +4,10 @@
 
 Coordinate advanced development and deployment workflows with clear component availability, testing and cost checks.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Define project requirements.

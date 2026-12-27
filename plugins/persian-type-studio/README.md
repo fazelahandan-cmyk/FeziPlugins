@@ -4,6 +4,10 @@
 
 Plan Persian typography, RTL text layouts and font choices for publication and digital design.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inspect language and font needs.

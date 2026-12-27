@@ -4,6 +4,10 @@
 
 Document Cloudflare DNS, Workers, domains and deployment workflows with least-privilege configuration and rollback.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inventory authorized zones and projects.

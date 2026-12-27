@@ -4,6 +4,10 @@
 
 Prepare reviewed Git pushes and publication to authorized GitHub repositories with checks for secrets and unintended changes.
 
+**Created by Fazel Esmaeilzadeh · FEZI Studio**
+
+[Agent Skill](SKILL.md) · [Installation](../../handbook/installation.md) · [MCP tools](../../handbook/mcp.md)
+
 ## Intended workflows
 
 1. Inspect working tree.

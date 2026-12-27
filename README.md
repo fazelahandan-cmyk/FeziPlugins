@@ -2,7 +2,7 @@
 
 <h1 align="center">FEZI Studio Plugins</h1>
 
-<p align="center">42 projects for AI, creative work, automation, and development.</p>
+<p align="center">42 projects for AI, creative work, automation, and development by Fazel Esmaeilzadeh (FEZI).</p>
 
 <p align="center"><a href="https://fzi.app">FEZI Studio</a> · <a href="https://persianDarkhorse.com">Persian Dark Horse</a> · <a href="https://t.me/FeziStudio">Join Telegram</a></p>
 
@@ -12,9 +12,11 @@ Browse the collection by category or open a project guide to see its workflow, l
 
 [Developer tools](#developer-tools) · [AI & automation](#ai-automation) · [Creator tools](#creator-tools) · [Studio & services](#studio-services) · [Project guides](#project-guides) · [Downloads](#reviewed-source-downloads)
 
+[![42 Agent Skills](https://img.shields.io/badge/Agent%20Skills-42-10b981)](UPGRADE-REPORT.md) · [Compatibility and installation](handbook/installation.md) · [Upgrade report](UPGRADE-REPORT.md)
+
 ## Getting started
 
-Start the shared catalog MCP locally with Node.js 20 or later. It provides project and skill lookups. Each source package has its own setup requirements.
+Start the shared catalog MCP locally with Node.js 22.12 or later. It provides project and skill lookups. Each source package has its own setup requirements.
 
 ```sh
 git clone https://github.com/fazelahandan-cmyk/FeziPlugins.git
