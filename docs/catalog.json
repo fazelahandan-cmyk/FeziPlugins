@@ -4,377 +4,377 @@
     "slug": "arina-live",
     "category": "AI & automation",
     "description": "live conversational interaction.",
-    "logo": "../plugins/arina-live/logo.png",
-    "readme": "../plugins/arina-live/README.md",
-    "download": "../plugins/arina-live/logo.png"
+    "logo": "logos/arina-live.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/arina-live/README.md",
+    "download": "logos/arina-live.png"
   },
   {
     "name": "EasyGit",
     "slug": "easygit",
     "category": "Developer tools",
     "description": "simpler Git workflows.",
-    "logo": "../plugins/easygit/logo.png",
-    "readme": "../plugins/easygit/README.md",
-    "download": "../plugins/easygit/logo.png"
+    "logo": "logos/easygit.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/easygit/README.md",
+    "download": "logos/easygit.png"
   },
   {
     "name": "FEZI Agent",
     "slug": "fezi-agent",
     "category": "AI & automation",
     "description": "an agent-focused assistant for multi-step tasks.",
-    "logo": "../plugins/fezi-agent/logo.png",
-    "readme": "../plugins/fezi-agent/README.md",
-    "download": "../plugins/fezi-agent/logo.png"
+    "logo": "logos/fezi-agent.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-agent/README.md",
+    "download": "logos/fezi-agent.png"
   },
   {
     "name": "FEZI AI",
     "slug": "fezi-ai",
     "category": "AI & automation",
     "description": "a gateway to FEZI Studio AI tools.",
-    "logo": "../plugins/fezi-ai/logo.png",
-    "readme": "../plugins/fezi-ai/README.md",
-    "download": "../plugins/fezi-ai/logo.png"
+    "logo": "logos/fezi-ai.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-ai/README.md",
+    "download": "logos/fezi-ai.png"
   },
   {
     "name": "FEZI AI Command Center",
     "slug": "fezi-ai-command-center",
     "category": "AI & automation",
     "description": "a workspace for organizing AI tasks.",
-    "logo": "../plugins/fezi-ai-command-center/logo.png",
-    "readme": "../plugins/fezi-ai-command-center/README.md",
-    "download": "../plugins/fezi-ai-command-center/logo.png"
+    "logo": "logos/fezi-ai-command-center.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-ai-command-center/README.md",
+    "download": "logos/fezi-ai-command-center.png"
   },
   {
     "name": "FEZI AI Shorts Studio",
     "slug": "fezi-ai-shorts-studio",
     "category": "AI & automation",
     "description": "aI-assisted short-video creation.",
-    "logo": "../plugins/fezi-ai-shorts-studio/logo.png",
-    "readme": "../plugins/fezi-ai-shorts-studio/README.md",
-    "download": "../plugins/fezi-ai-shorts-studio/logo.png"
+    "logo": "logos/fezi-ai-shorts-studio.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-ai-shorts-studio/README.md",
+    "download": "logos/fezi-ai-shorts-studio.png"
   },
   {
     "name": "FEZI Automation",
     "slug": "fezi-automation",
     "category": "AI & automation",
     "description": "tools for repetitive workflows.",
-    "logo": "../plugins/fezi-automation/logo.png",
-    "readme": "../plugins/fezi-automation/README.md",
-    "download": "../plugins/fezi-automation/logo.png"
+    "logo": "logos/fezi-automation.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-automation/README.md",
+    "download": "logos/fezi-automation.png"
   },
   {
     "name": "FEZI Books",
     "slug": "fezi-books",
     "category": "Creator tools",
     "description": "book and reading-content tools.",
-    "logo": "../plugins/fezi-books/logo.png",
-    "readme": "../plugins/fezi-books/README.md",
-    "download": "../plugins/fezi-books/logo.png"
+    "logo": "logos/fezi-books.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-books/README.md",
+    "download": "logos/fezi-books.png"
   },
   {
     "name": "FEZI Concept 01",
     "slug": "fezi-concept-01",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-01/logo.png",
-    "readme": "../plugins/fezi-concept-01/README.md",
-    "download": "../plugins/fezi-concept-01/logo.png"
+    "logo": "logos/fezi-concept-01.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-01/README.md",
+    "download": "logos/fezi-concept-01.png"
   },
   {
     "name": "FEZI Concept 02",
     "slug": "fezi-concept-02",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-02/logo.png",
-    "readme": "../plugins/fezi-concept-02/README.md",
-    "download": "../plugins/fezi-concept-02/logo.png"
+    "logo": "logos/fezi-concept-02.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-02/README.md",
+    "download": "logos/fezi-concept-02.png"
   },
   {
     "name": "FEZI Concept 03",
     "slug": "fezi-concept-03",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-03/logo.png",
-    "readme": "../plugins/fezi-concept-03/README.md",
-    "download": "../plugins/fezi-concept-03/logo.png"
+    "logo": "logos/fezi-concept-03.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-03/README.md",
+    "download": "logos/fezi-concept-03.png"
   },
   {
     "name": "FEZI Concept 04",
     "slug": "fezi-concept-04",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-04/logo.png",
-    "readme": "../plugins/fezi-concept-04/README.md",
-    "download": "../plugins/fezi-concept-04/logo.png"
+    "logo": "logos/fezi-concept-04.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-04/README.md",
+    "download": "logos/fezi-concept-04.png"
   },
   {
     "name": "FEZI Concept 05",
     "slug": "fezi-concept-05",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-05/logo.png",
-    "readme": "../plugins/fezi-concept-05/README.md",
-    "download": "../plugins/fezi-concept-05/logo.png"
+    "logo": "logos/fezi-concept-05.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-05/README.md",
+    "download": "logos/fezi-concept-05.png"
   },
   {
     "name": "FEZI Concept 06",
     "slug": "fezi-concept-06",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-06/logo.png",
-    "readme": "../plugins/fezi-concept-06/README.md",
-    "download": "../plugins/fezi-concept-06/logo.png"
+    "logo": "logos/fezi-concept-06.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-06/README.md",
+    "download": "logos/fezi-concept-06.png"
   },
   {
     "name": "FEZI Concept 07",
     "slug": "fezi-concept-07",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-07/logo.png",
-    "readme": "../plugins/fezi-concept-07/README.md",
-    "download": "../plugins/fezi-concept-07/logo.png"
+    "logo": "logos/fezi-concept-07.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-07/README.md",
+    "download": "logos/fezi-concept-07.png"
   },
   {
     "name": "FEZI Concept 08",
     "slug": "fezi-concept-08",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-08/logo.png",
-    "readme": "../plugins/fezi-concept-08/README.md",
-    "download": "../plugins/fezi-concept-08/logo.png"
+    "logo": "logos/fezi-concept-08.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-08/README.md",
+    "download": "logos/fezi-concept-08.png"
   },
   {
     "name": "FEZI Concept 09",
     "slug": "fezi-concept-09",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-09/logo.png",
-    "readme": "../plugins/fezi-concept-09/README.md",
-    "download": "../plugins/fezi-concept-09/logo.png"
+    "logo": "logos/fezi-concept-09.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-09/README.md",
+    "download": "logos/fezi-concept-09.png"
   },
   {
     "name": "FEZI Concept 10",
     "slug": "fezi-concept-10",
     "category": "Visual concepts",
     "description": "a numbered visual concept in the FEZI Studio collection. Its official product name and function have not been confirmed..",
-    "logo": "../plugins/fezi-concept-10/logo.png",
-    "readme": "../plugins/fezi-concept-10/README.md",
-    "download": "../plugins/fezi-concept-10/logo.png"
+    "logo": "logos/fezi-concept-10.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-concept-10/README.md",
+    "download": "logos/fezi-concept-10.png"
   },
   {
     "name": "FEZI Connect Hub",
     "slug": "fezi-connect-hub",
     "category": "Developer tools",
     "description": "connections between tools and services.",
-    "logo": "../plugins/fezi-connect-hub/logo.png",
-    "readme": "../plugins/fezi-connect-hub/README.md",
-    "download": "../plugins/fezi-connect-hub/logo.png"
+    "logo": "logos/fezi-connect-hub.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-connect-hub/README.md",
+    "download": "logos/fezi-connect-hub.png"
   },
   {
     "name": "FEZI Git Pusher",
     "slug": "fezi-git-pusher",
     "category": "Developer tools",
     "description": "publishing Git changes.",
-    "logo": "../plugins/fezi-git-pusher/logo.png",
-    "readme": "../plugins/fezi-git-pusher/README.md",
-    "download": "../plugins/fezi-git-pusher/logo.png"
+    "logo": "logos/fezi-git-pusher.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-git-pusher/README.md",
+    "download": "logos/fezi-git-pusher.png"
   },
   {
     "name": "FEZI Pinterest Batch Publisher",
     "slug": "fezi-pinterest-batch-publisher",
     "category": "Creator tools",
     "description": "preparing batches of Pinterest posts.",
-    "logo": "../plugins/fezi-pinterest-batch-publisher/logo.png",
-    "readme": "../plugins/fezi-pinterest-batch-publisher/README.md",
-    "download": "../plugins/fezi-pinterest-batch-publisher/logo.png"
+    "logo": "logos/fezi-pinterest-batch-publisher.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-pinterest-batch-publisher/README.md",
+    "download": "logos/fezi-pinterest-batch-publisher.png"
   },
   {
     "name": "FEZI Plugins",
     "slug": "fezi-plugins",
     "category": "Developer tools",
     "description": "the FEZI Studio plugin collection.",
-    "logo": "../plugins/fezi-plugins/logo.png",
-    "readme": "../plugins/fezi-plugins/README.md",
-    "download": "../plugins/fezi-plugins/logo.png"
+    "logo": "logos/fezi-plugins.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-plugins/README.md",
+    "download": "logos/fezi-plugins.png"
   },
   {
     "name": "FEZI Scholar",
     "slug": "fezi-scholar",
     "category": "Creator tools",
     "description": "research and study assistance.",
-    "logo": "../plugins/fezi-scholar/logo.png",
-    "readme": "../plugins/fezi-scholar/README.md",
-    "download": "../plugins/fezi-scholar/logo.png"
+    "logo": "logos/fezi-scholar.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-scholar/README.md",
+    "download": "logos/fezi-scholar.png"
   },
   {
     "name": "FEZI Site Control",
     "slug": "fezi-site-control",
     "category": "Developer tools",
     "description": "website management tasks.",
-    "logo": "../plugins/fezi-site-control/logo.png",
-    "readme": "../plugins/fezi-site-control/README.md",
-    "download": "../plugins/fezi-site-control/logo.png"
+    "logo": "logos/fezi-site-control.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-site-control/README.md",
+    "download": "logos/fezi-site-control.png"
   },
   {
     "name": "FEZI Studio",
     "slug": "fezi-studio",
     "category": "Studio & services",
     "description": "the central FEZI Studio identity.",
-    "logo": "../plugins/fezi-studio/logo.png",
-    "readme": "../plugins/fezi-studio/README.md",
-    "download": "../plugins/fezi-studio/logo.png"
+    "logo": "logos/fezi-studio.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-studio/README.md",
+    "download": "logos/fezi-studio.png"
   },
   {
     "name": "FEZI Studio Premium",
     "slug": "fezi-studio-premium",
     "category": "Studio & services",
     "description": "premium FEZI Studio options.",
-    "logo": "../plugins/fezi-studio-premium/logo.png",
-    "readme": "../plugins/fezi-studio-premium/README.md",
-    "download": "../plugins/fezi-studio-premium/logo.png"
+    "logo": "logos/fezi-studio-premium.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-studio-premium/README.md",
+    "download": "logos/fezi-studio-premium.png"
   },
   {
     "name": "FEZI Telegram Bot Maker",
     "slug": "fezi-telegram-bot-maker",
     "category": "AI & automation",
     "description": "planning and building Telegram bots.",
-    "logo": "../plugins/fezi-telegram-bot-maker/logo.png",
-    "readme": "../plugins/fezi-telegram-bot-maker/README.md",
-    "download": "../plugins/fezi-telegram-bot-maker/logo.png"
+    "logo": "logos/fezi-telegram-bot-maker.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-telegram-bot-maker/README.md",
+    "download": "logos/fezi-telegram-bot-maker.png"
   },
   {
     "name": "FEZI Website Controller",
     "slug": "fezi-website-controller",
     "category": "Developer tools",
     "description": "website operations and review.",
-    "logo": "../plugins/fezi-website-controller/logo.png",
-    "readme": "../plugins/fezi-website-controller/README.md",
-    "download": "../plugins/fezi-website-controller/logo.png"
+    "logo": "logos/fezi-website-controller.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezi-website-controller/README.md",
+    "download": "logos/fezi-website-controller.png"
   },
   {
     "name": "FeziPay",
     "slug": "fezipay",
     "category": "Studio & services",
     "description": "payment-related workflows.",
-    "logo": "../plugins/fezipay/logo.png",
-    "readme": "../plugins/fezipay/README.md",
-    "download": "../plugins/fezipay/logo.png"
+    "logo": "logos/fezipay.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/fezipay/README.md",
+    "download": "logos/fezipay.png"
   },
   {
     "name": "GitFez Host Manager",
     "slug": "gitfez-host-manager",
     "category": "Developer tools",
     "description": "git-related hosting management.",
-    "logo": "../plugins/gitfez-host-manager/logo.png",
-    "readme": "../plugins/gitfez-host-manager/README.md",
-    "download": "../plugins/gitfez-host-manager/logo.png"
+    "logo": "logos/gitfez-host-manager.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/gitfez-host-manager/README.md",
+    "download": "logos/gitfez-host-manager.png"
   },
   {
     "name": "HostGPT GitFez",
     "slug": "hostgpt-gitfez",
     "category": "Developer tools",
     "description": "hosting and GitFez workflows.",
-    "logo": "../plugins/hostgpt-gitfez/logo.png",
-    "readme": "../plugins/hostgpt-gitfez/README.md",
-    "download": "../plugins/hostgpt-gitfez/logo.png"
+    "logo": "logos/hostgpt-gitfez.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/hostgpt-gitfez/README.md",
+    "download": "logos/hostgpt-gitfez.png"
   },
   {
     "name": "Persian Type Studio",
     "slug": "persian-type-studio",
     "category": "Creator tools",
     "description": "persian typography creation.",
-    "logo": "../plugins/persian-type-studio/logo.png",
-    "readme": "../plugins/persian-type-studio/README.md",
-    "download": "../plugins/persian-type-studio/logo.png"
+    "logo": "logos/persian-type-studio.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/persian-type-studio/README.md",
+    "download": "logos/persian-type-studio.png"
   },
   {
     "name": "Plugin Boss",
     "slug": "plugin-boss",
     "category": "Developer tools",
     "description": "organizing plugins.",
-    "logo": "../plugins/plugin-boss/logo.png",
-    "readme": "../plugins/plugin-boss/README.md",
-    "download": "../plugins/plugin-boss/logo.png"
+    "logo": "logos/plugin-boss.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/plugin-boss/README.md",
+    "download": "logos/plugin-boss.png"
   },
   {
     "name": "Plugin Finder",
     "slug": "plugin-finder",
     "category": "Developer tools",
     "description": "finding a plugin for a specific need.",
-    "logo": "../plugins/plugin-finder/logo.png",
-    "readme": "../plugins/plugin-finder/README.md",
-    "download": "../plugins/plugin-finder/logo.png"
+    "logo": "logos/plugin-finder.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/plugin-finder/README.md",
+    "download": "logos/plugin-finder.png"
   },
   {
     "name": "Plugin Saz",
     "slug": "plugin-saz",
     "category": "Developer tools",
     "description": "designing and creating plugins.",
-    "logo": "../plugins/plugin-saz/logo.png",
-    "readme": "../plugins/plugin-saz/README.md",
-    "download": "../plugins/plugin-saz/logo.png"
+    "logo": "logos/plugin-saz.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/plugin-saz/README.md",
+    "download": "logos/plugin-saz.png"
   },
   {
     "name": "Replit Websites Deployer",
     "slug": "replit-websites-deployer",
     "category": "Developer tools",
     "description": "publishing websites from Replit.",
-    "logo": "../plugins/replit-websites-deployer/logo.png",
-    "readme": "../plugins/replit-websites-deployer/README.md",
-    "download": "../plugins/replit-websites-deployer/logo.png"
+    "logo": "logos/replit-websites-deployer.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/replit-websites-deployer/README.md",
+    "download": "logos/replit-websites-deployer.png"
   },
   {
     "name": "Skill Creator",
     "slug": "skill-creator",
     "category": "Creator tools",
     "description": "creating reusable AI skills.",
-    "logo": "../plugins/skill-creator/logo.png",
-    "readme": "../plugins/skill-creator/README.md",
-    "download": "../plugins/skill-creator/logo.png"
+    "logo": "logos/skill-creator.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/skill-creator/README.md",
+    "download": "logos/skill-creator.png"
   },
   {
     "name": "Super Plugin",
     "slug": "super-plugin",
     "category": "Developer tools",
     "description": "combining several tasks in one workflow.",
-    "logo": "../plugins/super-plugin/logo.png",
-    "readme": "../plugins/super-plugin/README.md",
-    "download": "../plugins/super-plugin/logo.png"
+    "logo": "logos/super-plugin.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/super-plugin/README.md",
+    "download": "logos/super-plugin.png"
   },
   {
     "name": "Uncensored GPT",
     "slug": "uncensored-gpt",
     "category": "AI & automation",
     "description": "conversational AI.",
-    "logo": "../plugins/uncensored-gpt/logo.png",
-    "readme": "../plugins/uncensored-gpt/README.md",
-    "download": "../plugins/uncensored-gpt/logo.png"
+    "logo": "logos/uncensored-gpt.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/uncensored-gpt/README.md",
+    "download": "logos/uncensored-gpt.png"
   },
   {
     "name": "Unlimited Email",
     "slug": "unlimited-email",
     "category": "Studio & services",
     "description": "email-related workflows.",
-    "logo": "../plugins/unlimited-email/logo.png",
-    "readme": "../plugins/unlimited-email/README.md",
-    "download": "../plugins/unlimited-email/logo.png"
+    "logo": "logos/unlimited-email.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/unlimited-email/README.md",
+    "download": "logos/unlimited-email.png"
   },
   {
     "name": "Wan2 Free",
     "slug": "wan2-free",
     "category": "Creator tools",
     "description": "aI video workflows.",
-    "logo": "../plugins/wan2-free/logo.png",
-    "readme": "../plugins/wan2-free/README.md",
-    "download": "../plugins/wan2-free/logo.png"
+    "logo": "logos/wan2-free.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/wan2-free/README.md",
+    "download": "logos/wan2-free.png"
   },
   {
     "name": "Website Builder Pro",
     "slug": "website-builder-pro",
     "category": "Developer tools",
     "description": "building website pages.",
-    "logo": "../plugins/website-builder-pro/logo.png",
-    "readme": "../plugins/website-builder-pro/README.md",
-    "download": "../plugins/website-builder-pro/logo.png"
+    "logo": "logos/website-builder-pro.png",
+    "readme": "https://github.com/fazelahandan-cmyk/FeziPlugins/blob/main/plugins/website-builder-pro/README.md",
+    "download": "logos/website-builder-pro.png"
   }
 ]
