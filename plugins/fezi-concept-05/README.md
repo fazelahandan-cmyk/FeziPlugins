@@ -25,3 +25,28 @@ The source code, installation steps, supported platforms, release history, and l
 
 - [FEZI Studio](https://fzi.app)
 - [Persian Dark Horse](https://persianDarkhorse.com)
+
+## معرفی و کاربرد
+
+**FEZI Concept 05** یک طرح تصویری شماره‌گذاری‌شده از مجموعهٔ فضی استودیو است؛ نام و کارکرد رسمی آن هنوز مشخص نشده است. این صفحه لوگوی اختصاصی، پیوندهای رسمی و جایگاه آن در فهرست فضی استودیو را یک‌جا نگه می‌دارد. تصویر محصول را می‌توان از لینک پایین همین صفحه دریافت کرد. توضیح قابلیت‌ها بر اساس نام محصول نوشته شده است و جزئیات فنی پس از دریافت کد و مستندات رسمی افزوده می‌شود.
+
+## نحوهٔ استفاده
+
+پس از اعلام نام محصول، این بخش با راهنمای استفادهٔ همان محصول تکمیل می‌شود. برای آخرین اطلاعات و راه ارتباطی، به [وب‌سایت فضی استودیو](https://fzi.app) و [کانال تلگرام](https://t.me/FeziStudio) مراجعه کنید.
+
+## دریافت فایل‌ها
+
+دستور زیر فهرست، صفحهٔ معرفی و لوگوی این محصول را دریافت می‌کند:
+
+```bash
+git clone https://github.com/fazelahandan-cmyk/FeziPlugins.git
+cd FeziPlugins/plugins/fezi-concept-05
+```
+
+این دستور **پلاگین اجرایی را نصب نمی‌کند**. دستور نصب خود پلاگین پس از دریافت فایل‌های کد و راهنمای رسمی به این بخش اضافه می‌شود.
+
+## ارتباط با فضی استودیو
+
+[![Telegram](https://img.shields.io/badge/Telegram-Join%20FeziStudio-26A5E4?logo=telegram&logoColor=white)](https://t.me/FeziStudio)
+
+برای خبرهای انتشار و راهنمای پلاگین‌ها، [عضو کانال FeziStudio شوید](https://t.me/FeziStudio).
